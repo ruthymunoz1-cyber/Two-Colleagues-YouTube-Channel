@@ -108,6 +108,16 @@ Confirmed exact field list, in order, from the live app: Name · Age · Gender/i
 - **⚠️ Standing rule (locked, Dec 2026) — the long-run growth curve:** this is planned as an ongoing series, not a 5-episode arc, so Maria's English keeps improving well past the launch batch — but gradually, never in unrealistic jumps. No episode should play as a noticeably large leap over the one before it; adjacent episodes should feel like neighbors on the same curve, not before-and-after shots. The direction is real and should be visible if you compare episodes that are far apart (say, Video 1 against Video 10+), the way real second-language progress actually feels — slow, uneven, mostly invisible week to week. She never arrives at perfection, or at native-like fluency — not by Video 10, not ever. A harder episode or a genuinely new situation (kitchen blame, a freeze-up, anything she hasn't faced before) can still rattle her even after real progress elsewhere — that's accurate, not a continuity error, and scripts shouldn't avoid it to protect her growth arc. Two post-launch episodes already on file reflect this correctly: Video 6 ("Blamed for Kitchen") notes her fluency as "noticeably higher than the launch batch" (a step, not a leap — still B1–B2), and Video 7 ("When Your English Freezes") deliberately holds her at that same post-launch baseline rather than advancing again, and is explicit that freezing is not a comprehension problem and doesn't make her incompetent — freezing happens at every level. Use that pairing as the model for pacing future episodes: advance occasionally, hold steady often, never regress the underlying skill even when a scene shows her rattled.
 - **Language variants (Month 3+):** use the Lab's language/culture variant generator off these two masters — Spanish: Yesenia (server) + Señor López (manager); French: Amina/Karim + Monsieur Dubois — per the handoff naming table. Variants are new characters with their own sheets, not re-skins mid-series.
 
+## ✅ Recovered asset files (Dec 2026)
+
+The RAMP studio's Gallery data (where these lived originally) was lost — likely a browser site-data clear that wiped its local storage. Ruthy located her own saved copies and they're now stored permanently in this repo, not just browser storage, at `restaurant-track/characters/approved-assets/`:
+
+- `james-master-portrait.webp` — James's approved master portrait (manager, black button-down, "MANAGER" lanyard)
+- `maria-turnaround-sheet.webp` — Maria's approved 5-angle turnaround sheet + 3 face closeups (sheet #3, the final locked version per the log above)
+- `maria-face-closeup-approved.webp` — Maria's standalone approved face-closeup reference (the one logged above as the ear/earring/hair reference for recap framing)
+
+**These are now the canonical reference files for regenerating or re-uploading Maria and James into any studio copy** (local, hosted, or a fresh one) — no need to regenerate from the text spec unless these are also lost. Re-upload them as each character's Reference Photo when recreating the character in a new Character Lab instance.
+
 ## Entry checklist
 
 - [ ] Enter Maria in Character Lab → generate portrait → approve → pin seed
