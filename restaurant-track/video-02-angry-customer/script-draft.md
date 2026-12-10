@@ -1,12 +1,12 @@
 # Video 2 — Script Draft
 
 **Working title:** When the Customer Is Angry — De-escalation Phrases That Work
-**Status:** DRAFT v2 — rewritten per the Dec 2026 founder direction: acting first, teaching saved entirely for the closing recap. Supersedes v1's "Skill 1/2/3" role-play-practice structure — flagged and preserved in git history, not deleted.
+**Status:** DRAFT v3 — combination draft per Ruthy's Dec 2026 revision notes, same methodology as Video 1: strongest beats pulled from v1 (the role-play era), stakes and agency kept from v2. Supersedes v2 — both v1 and v2 preserved in git history, not deleted.
 **Level:** B1–B2
-**Characters:** Maria (server) · James (manager) · angry customer (James's voice, treated) · one additional frustrated-guest voice
-**Runtime target:** ~8 minutes + 60-second Shorts promo
+**Characters:** Maria (server) · James (manager) · angry customer (dedicated, distinct voice actor — never doubled with James) · one additional frustrated-guest voice
+**Runtime target:** ~8:30 + 60-second Shorts promo
 
-**⚠️ Production rules (locked):** whiteboard ONLY in the recap · no captions burned into visuals (word-timed `.srt` uploaded to YouTube instead) · no on-the-nose "Key Phrase" labels or fourth-wall asides anywhere in the main scene — the recap is the only place anything gets named.
+**⚠️ Production rules (locked):** whiteboard ONLY in the recap · no captions burned into visuals (word-timed `.srt` uploaded to YouTube instead) · no on-the-nose "Key Phrase" labels or fourth-wall asides anywhere in the main scene — one deliberate exception (Maria's single direct-address line bridging the cold open), explicit instruction otherwise saved entirely for the recap.
 
 ---
 
@@ -23,19 +23,25 @@
 
 ---
 
-## COLD OPEN — HOOK (0:00–0:25)
+## COLD OPEN — HOOK (0:00–0:30)
 
 **[SCENE: Dinner service. Maria sets a plate down at a table.]**
 
-**CUSTOMER (James's voice, sharp and loud):** This is WRONG. I said NO cheese. Do you people even listen? I've been waiting thirty minutes for the wrong food!
+**CUSTOMER (loud):** This is WRONG. I said NO cheese. Do you people even listen? I've been waiting thirty minutes for the wrong food!
 
-**[Maria mid-flinch. A beat. Hard cut — no VO explaining what's coming.]**
+**[Maria mid-flinch. A real beat.]**
+
+**[HARD CUT.]**
+
+**MARIA (VO, quiet — the one direct address in this episode):** I thought the worst part was already happening. I had no idea what else that night still had for both of us.
+
+**[Cut to: earlier that evening.]**
 
 ---
 
-## PART 1 — THE SETUP (0:25–1:10)
+## PART 1 — THE SETUP (0:30–1:20)
 
-**[SCENE: Earlier the same evening. Host stand near the entrance — unmanned. JAMES is there instead of a host, juggling a reservation book, a phone against his shoulder, and a line of three parties waiting.]**
+**[SCENE: Host stand near the entrance — unmanned. JAMES is there instead of a host, juggling a reservation book, a phone against his shoulder, and a line of three parties waiting.]**
 
 **JAMES (phone, strained):** Yes — I understand it's been thirty minutes, I'm so— *(covers the phone, to the waiting parties)* Two minutes, I promise. *(back to phone)* I'm sorry, go ahead.
 
@@ -49,11 +55,19 @@
 
 **JAMES:** I want the night to be over. *(catches himself, exhales)* No — I've got it. Go, your tables are stacking up.
 
-**[Maria hesitates half a second, then goes. James turns back to the waiting line, visibly stretched thin.]**
+**[She starts to go. He stops her, half a beat, before he loses the thought.]**
+
+**JAMES:** Hey — if someone gets loud on you tonight, you don't have to match it. Slower and quieter wins, every time. That's all I've got for you right now.
+
+**MARIA:** That's surprisingly specific for a guy juggling three phone calls.
+
+**JAMES (already back to the phone):** Go. Your tables.
+
+**[She goes. He turns back to the waiting line, visibly stretched thin.]**
 
 ---
 
-## PART 2 — THE SHIFT (1:10–3:30)
+## PART 2 — THE SHIFT (1:20–3:40)
 
 **[SCENE: Dining room. MARIA at a table where a guest is visibly impatient, tapping a fork.]**
 
@@ -79,7 +93,7 @@
 
 ---
 
-## PART 3 — THE BLOWUP (3:30–4:50)
+## PART 3 — THE BLOWUP (3:40–5:00)
 
 **[SCENE: Back to the cold-open table. MARIA has just set down the wrong plate.]**
 
@@ -103,7 +117,7 @@
 
 ---
 
-## PART 4 — THE PAYOFF (4:50–6:10)
+## PART 4 — THE PAYOFF (5:00–6:10)
 
 **[SCENE: Maria returns with the corrected plate.]**
 
@@ -123,32 +137,34 @@
 
 ---
 
-## RECAP SEGMENT — ANIMATED WHITEBOARD QUIZ (6:10–7:20)
+## RECAP SEGMENT — ANIMATED WHITEBOARD QUIZ (6:10–7:30)
 
-**[REQUIRED SEGMENT — the ONLY portion of the episode where the whiteboard appears. Maria and James side by side, post-shift. Q → 3-SECOND PAUSE → A.]**
+**[REQUIRED SEGMENT — the ONLY portion of the episode where the whiteboard appears. Maria and James side by side, post-shift. Both lead this, not just James. Q → REAL pause (4–5s) → A. This is the first time anything from the episode gets explicitly named.]**
 
-**JAMES:** Okay — table 12. Walk me through what actually worked, because your first move wasn't it.
+**MARIA:** Before you ask me anything — let me replay something. *(to the viewer)* "This is wrong, I said no cheese, do you people even listen?" What's your first instinct, hearing that?
 
-**MARIA:** My first move was three "sorry"s in a row. Didn't help at all.
+**[PAUSE — 4–5s]**
 
-**JAMES:** Right — because repeating an apology just sounds like panic. What did you switch to?
-**[PAUSE — 3s]**
+**MARIA:** Mine was three "sorry"s in a row. Didn't help at all.
+
+**JAMES:** Because repeating an apology just sounds like panic. What did you switch to?
+**[PAUSE — 4–5s]**
 **MARIA:** Slower, quieter, and: "I'm so sorry about that." Once.
 
 **JAMES:** Then he told you what was wrong. Agree or explain first?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** Agree. "You're right — that's not what you ordered." The second you explain, it sounds like an excuse.
 
 **JAMES:** Then straight to the fix?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** "Let me fix that for you right away." Agree, then act — no essay in between.
 
 **JAMES:** You bring the new plate. What do you say instead of apologizing again?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** "Thank you for your patience."
 
 **JAMES:** And if he'd stayed angry — what's the ladder?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** "I completely understand" → "Would you like to speak with my manager?" → and only with your okay, "This one is on us." Then close with "Is there anything else I can make right for you?"
 
 **[WHITEBOARD: all 8 phrases visible as the completed board]**
@@ -159,9 +175,13 @@
 
 **JAMES:** Sure. Just a water glass.
 
+**MARIA (beat):** I used to think an angry customer was angry at me. He wasn't. He was just having a bad night. Same as us, tonight.
+
+**JAMES (quiet):** Same as us.
+
 ---
 
-## OUTRO + CTA (7:20–7:50)
+## OUTRO + CTA (7:30–8:00)
 
 **MARIA:** Next shift — if someone gets loud, slow down and agree first. Tell us in the comments how it goes. We read every one.
 
@@ -186,9 +206,11 @@
 ## Production Notes
 
 - **Tone:** The de-escalation ladder is taught entirely through Maria's own trial-and-correction in the moment (she visibly tries the wrong instinct first — stacked apologies — then self-corrects), not through James coaching her beforehand. Protect that self-correction beat; it's the emotional core of the episode.
+- **James's one line at the host stand** ("you don't have to match it") is the episode's nod to "manager who makes time to help," pulled from the earlier lecture-era draft and compressed to a single sentence he delivers mid-crisis, not a scene. Keep it brief — the point is that he makes time even when he visibly can't afford to, not that he teaches a lesson.
 - **Reciprocity beat:** The water-glass moment (Maria calms James's guest without addressing James directly) is load-bearing — it's the proof that help runs both directions this episode. Don't cut for time.
 - **James's stakes:** Running the host stand solo on a packed night, visibly near his own breaking point, is what makes his recovery (and his later acknowledgment to Maria) land as real rather than performative mentorship.
-- **Voiceover:** James's "angry customer" register needs real heat without becoming cartoonish — anger should read as believable, then audibly cool. His own near-snap at the host stand is a second, quieter register — frustration, not villainy.
+- **Maria's closing line in the recap** ("I used to think an angry customer was angry at me…") is this episode's version of the lecture-era draft's most-shared line, now arrived at by Maria herself through experience rather than told to her in advance. Protect it — no rush to the outro after it.
+- **Voiceover:** The angry customer gets a dedicated, distinct voice actor — not James doubling. His register needs real heat without becoming cartoonish — anger should read as believable, then audibly cool. James's own near-snap at the host stand is a separate, quieter register — frustration, not villainy, and stays his own voice throughout.
 - **Whiteboard:** recap only. **Captions:** `.srt` upload only, never burned in.
 - **Cross-language port:** "Dos Colegas Español: El Cliente Enojado" — the handoff's own example. This script is the port template.
 

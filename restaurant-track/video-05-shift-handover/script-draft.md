@@ -1,13 +1,13 @@
 # Video 5 — Script Draft
 
 **Working title:** Shift Handover: Telling the Next Server What They Need to Know
-**Status:** DRAFT v2 — rewritten per the Dec 2026 founder direction: acting first, teaching saved entirely for the closing recap. Supersedes v1's "Skill 1/2/3" structure — flagged and preserved in git history, not deleted. Per the founder memo, this draft shows Maria's growing leadership *behaviorally* and leaves any formal promotion explicitly open — that decision stays with Ruthy.
+**Status:** DRAFT v3 — combination draft per Ruthy's Dec 2026 revision notes, same methodology as Video 1: strongest beats pulled from v1 (the role-play era), stakes and agency kept from v2. Supersedes v2 — both v1 and v2 preserved in git history, not deleted. Per the founder memo, this draft shows Maria's growing leadership *behaviorally* and leaves any formal promotion explicitly open — that decision stays with Ruthy.
 **Level:** B1–B2 — the launch batch's most advanced episode: structured speaking (summarize + prioritize)
 **Characters:** Maria (server, ending her shift) · James (manager, covering the floor as closer tonight — keeps the batch to two characters)
 **Launch-batch finale:** contains callbacks to Videos 1–4, rewarding viewers who watch the whole launch lineup.
-**Runtime target:** ~8 minutes + 60-second Shorts promo
+**Runtime target:** ~8:15 + 60-second Shorts promo
 
-**⚠️ Production rules (locked):** whiteboard ONLY in the recap · no captions burned into visuals (word-timed `.srt` uploaded to YouTube instead) · no "Key Phrase" labels or structured lecture in the main scene.
+**⚠️ Production rules (locked):** whiteboard ONLY in the recap · no captions burned into visuals (word-timed `.srt` uploaded to YouTube instead) · no "Key Phrase" labels or structured lecture in the main scene — one deliberate exception (Maria's single direct-address line bridging the cold open).
 
 ---
 
@@ -24,7 +24,7 @@
 
 ---
 
-## COLD OPEN — HOOK (0:00–0:25)
+## COLD OPEN — HOOK (0:00–0:30)
 
 **[SCENE: Shift change. Maria, exhausted, apron half off, bag on shoulder. James walks in tying his apron — he's covering the close tonight.]**
 
@@ -32,11 +32,17 @@
 
 **MARIA (already halfway to the door, vague hand-wave):** Um… table 9 is… something? The bar guy is… you'll see. Oh, and there's a thing with the kitchen. Bye!
 
-**[Freeze on James's face: pure horror. Hard cut — no VO lesson-preview.]**
+**[Freeze on James's face: pure horror.]**
+
+**[HARD CUT.]**
+
+**MARIA (VO, quiet — the one direct address in this episode):** That actually happened. Let me show you the version of me from earlier that same night — before I figured any of this out.
+
+**[Cut to: earlier that evening.]**
 
 ---
 
-## PART 1 — THE SETUP (0:25–1:00)
+## PART 1 — THE SETUP (0:30–1:05)
 
 **[SCENE: Rewind — earlier that evening. JAMES arrives tying his apron, a little stiff about it. MARIA notices.]**
 
@@ -52,13 +58,21 @@
 
 ---
 
-## PART 2 — THE SHIFT (1:00–3:50)
+## PART 2 — THE SHIFT (1:05–4:00)
 
 **[SCENE: Service rolling. MARIA flags down a food runner passing by.]**
 
 **MARIA:** Can you get water refills to table 9? They've been waiting on dessert a while — don't want them forgotten.
 
-**[Small, unremarkable moment — she's already doing the "urgent, specific, one sentence" instinct without anyone naming it. Later, at the pass:]**
+**[Small, unremarkable moment — she's already doing the "urgent, specific, one sentence" instinct without anyone naming it.]**
+
+**[Later, a to-go bag sits on the counter. MARIA grabs it and starts toward a man walking past, then checks the receipt stapled to it.]**
+
+**MARIA:** Here's your— *(stops)* Actually, sorry — this one's for table 4, not you. One sec.
+
+**[She swaps it for the right bag, hands it to the right person. No bigger deal made of it — just a shift, not a crisis.]**
+
+**[At the pass:]**
 
 **CHEF (O.S.):** 86 salmon!
 
@@ -78,7 +92,7 @@
 
 ---
 
-## PART 3 — THE HANDOVER (3:50–5:30)
+## PART 3 — THE HANDOVER (4:00–5:40)
 
 **[SCENE: End of the night — mirror of the cold open. Maria, bag on shoulder, apron off. James tying his street jacket. Same setup, completely different Maria. One continuous take; a subtle clock in frame ticks roughly sixty seconds.]**
 
@@ -102,37 +116,41 @@
 
 ---
 
-## RECAP SEGMENT — ANIMATED WHITEBOARD QUIZ (5:30–6:30)
+## RECAP SEGMENT — ANIMATED WHITEBOARD QUIZ (5:40–6:50)
 
-**[REQUIRED SEGMENT — the ONLY portion of the episode where the whiteboard appears. Maria and James at the counter, whiteboard fills the frame. Q → 3-SECOND PAUSE → A.]**
+**[REQUIRED SEGMENT — the ONLY portion of the episode where the whiteboard appears. Maria and James at the counter, post-shift. Both lead this, not just James. Q → REAL pause (4–5s) → A.]**
 
-**JAMES:** Last recap of the launch. Out loud — you know the drill by now.
+**MARIA:** Before you ask me anything — can I admit something? Earlier that same night, I almost handed a to-go bag to the wrong person.
 
-**JAMES:** Question one: what order does a handover go in?
-**[PAUSE — 3s]**
+**JAMES (small laugh):** You caught it, though.
+
+**MARIA:** I caught it.
+
+**JAMES:** Last recap of the launch. Question one: what order does a handover go in?
+**[PAUSE — 4–5s]**
 **MARIA:** Urgent → in progress → good to know. A list, not a story.
 
 **JAMES:** Question two: how do you open one?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** "Here's what you need to know."
 
 **JAMES:** Question three: how much English does each table get?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** One sentence — status plus what happens next. "Table 9 is still waiting on their dessert."
 
 **JAMES:** Question four: what kind of news is "86 salmon"?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** Good-to-know — restaurant-wide, the whole floor needs it.
 
 **JAMES:** Last question of the whole launch: how do you leave?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** Close the loop: "Anything you need from me before I go?" — and hope for: "You're all set. Have a good shift!"
 
 **[WHITEBOARD: all 8 phrases visible as the completed board]**
 
 ---
 
-## OUTRO + CTA — LAUNCH FINALE (6:30–7:10)
+## OUTRO + CTA — LAUNCH FINALE (6:50–7:30)
 
 **MARIA:** That's the whole launch: taking orders at any speed, calming angry customers, speaking kitchen, calling in sick without guilt — and now leaving a shift like a professional.
 
@@ -161,6 +179,7 @@
 ## Production Notes
 
 - **No explicit "this gets you promoted" line in-scene** — per the founder memo, Maria's growth is shown behaviorally (the clean handover, James leaning on her read of the room) and James's closing line is a private, unresolved thought, not an announcement. Leave it there; any actual promotion/title/timing is Ruthy's call, not scripted here.
+- **The to-go-bag mistake (Part 2) is a small, deliberate humanizing beat** — even in the capstone episode, she's not infallible, just visibly good at recovering quickly and without drama. Keep it light; it should read as an ordinary moment in a long shift, not a setback.
 - **James's stake:** he's uneasy covering the floor himself tonight (prefers the office, feels rusty) — that's what makes Maria's unprompted briefings during the shift read as real help, not a student answering a teacher's questions.
 - **Reciprocity beat:** Maria briefing James on the regular's order, unprompted, mid-shift — load-bearing, don't cut for time.
 - **The payoff scene is still the episode's centerpiece:** keep the 60-second continuous handover with the soft ticking clock — it's also the natural clip for promo reuse.

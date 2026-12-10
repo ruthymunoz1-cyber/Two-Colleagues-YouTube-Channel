@@ -1,12 +1,12 @@
 # Video 3 — Script Draft
 
 **Working title:** Kitchen English: What the Chef Is Actually Saying to You
-**Status:** DRAFT v2 — rewritten per the Dec 2026 founder direction: acting first, teaching saved entirely for the closing recap. Supersedes v1's "Skill 1/2/3" structure — flagged and preserved in git history, not deleted.
+**Status:** DRAFT v3 — combination draft per Ruthy's Dec 2026 revision notes, same methodology as Video 1: strongest beats pulled from v1 (the role-play era), stakes and agency kept from v2. Supersedes v2 — both v1 and v2 preserved in git history, not deleted.
 **Level:** B1–B2 — the launch batch's **listening comprehension** episode
-**Characters:** Maria (server) · James (manager) · Chef (James's voice, treated — louder, clipped register)
-**Runtime target:** ~8 minutes + 60-second Shorts promo
+**Characters:** Maria (server) · James (manager) · Chef (dedicated, distinct voice actor — louder, clipped register, never doubled with James)
+**Runtime target:** ~8:30 + 60-second Shorts promo
 
-**⚠️ Production rules (locked):** whiteboard ONLY in the recap · no captions burned into visuals (word-timed `.srt` uploaded to YouTube instead) · no "Key Term" labels or fourth-wall asides in the main scene.
+**⚠️ Production rules (locked):** whiteboard ONLY in the recap · no captions burned into visuals (word-timed `.srt` uploaded to YouTube instead) · no "Key Term" labels or fourth-wall asides in the main scene — one deliberate exception (Maria's single direct-address line bridging the cold open).
 
 ---
 
@@ -23,17 +23,23 @@
 
 ---
 
-## COLD OPEN — HOOK (0:00–0:25)
+## COLD OPEN — HOOK (0:00–0:30)
 
 **[SCENE: The kitchen pass at full rush. Steam, ticket printer chattering.]**
 
-**CHEF (James's voice, rapid-fire):** "86-salmon-fire-12-two-burgers-all-day-Maria-run-this-on-the-fly-BEHIND!"
+**CHEF (rapid-fire):** "86-salmon-fire-12-two-burgers-all-day-Maria-run-this-on-the-fly-BEHIND!"
 
-**[Maria stands at the pass holding a plate, wide-eyed, catching maybe one word in four. Hard cut — no VO lesson-preview.]**
+**[Maria stands at the pass holding a plate, wide-eyed, catching maybe one word in four.]**
+
+**[HARD CUT.]**
+
+**MARIA (VO, quiet — the one direct address in this episode):** I studied English for six years. Nobody taught me that. Let me show you what the kitchen actually sounds like, and how I stopped drowning in it.
+
+**[Cut to: earlier that evening.]**
 
 ---
 
-## PART 1 — THE SETUP (0:25–1:00)
+## PART 1 — THE SETUP (0:30–1:10)
 
 **[SCENE: Pre-shift. Kitchen still quiet, but JAMES is at the pass looking at a prep list, visibly concerned. A newer LINE COOK is behind on prep, flustered.]**
 
@@ -53,7 +59,7 @@
 
 ---
 
-## PART 2 — THE SHIFT (1:00–3:40)
+## PART 2 — THE SHIFT (1:10–3:50)
 
 **[SCENE: Service picks up. MARIA at the pass, picking up a plate.]**
 
@@ -93,7 +99,7 @@
 
 ---
 
-## PART 3 — THE RUSH, AGAIN (3:40–5:00)
+## PART 3 — THE RUSH, AGAIN (3:50–5:10)
 
 **[SCENE: Peak rush. A TABLE flags Maria down.]**
 
@@ -109,7 +115,7 @@
 
 ---
 
-## PART 4 — THE PAYOFF (5:00–6:10)
+## PART 4 — THE PAYOFF (5:10–6:20)
 
 **[SCENE: Full rush, mirroring the cold open exactly.]**
 
@@ -123,30 +129,34 @@
 
 ---
 
-## RECAP SEGMENT — ANIMATED WHITEBOARD QUIZ (6:10–7:20)
+## RECAP SEGMENT — ANIMATED WHITEBOARD QUIZ (6:20–7:40)
 
-**[REQUIRED SEGMENT — the ONLY portion of the episode where the whiteboard appears. Maria and James at the pass, post-shift. Q → 3-SECOND PAUSE → A.]**
+**[REQUIRED SEGMENT — the ONLY portion of the episode where the whiteboard appears. Maria and James at the pass, post-shift. Both lead this, not just James. Q → REAL pause (4–5s) → A.]**
 
-**JAMES:** Okay — kitchen English, decoded. Answer out loud.
+**MARIA:** Before anything else — let me play that cold-open line back for you. "86-salmon-fire-12-two-burgers-all-day-run-this-on-the-fly-BEHIND." How many of those did YOU catch, first listen?
+
+**[PAUSE — 4–5s]**
+
+**MARIA:** First night, I caught maybe two. Here's what the rest means.
 
 **JAMES:** Chef shouts "86 chicken." What does it mean, and what do you say back?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** We're out of chicken. I confirm: "Got it — 86 chicken."
 
 **JAMES:** You hear "Behind!" What do you do — and what do you never do?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** Say it back and keep moving forward. Never step backwards — I learned that one the hard way tonight.
 
 **JAMES:** "Fire table 12" — is something burning?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** No. It means start cooking table 12's food right now.
 
 **JAMES:** "Four burgers, all day" — what's "all day"?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** The total across every ticket. Four burgers, everything counted.
 
 **JAMES:** The kitchen calls anything to you. One-word answer that keeps the chef calm?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** "Heard!"
 
 **[WHITEBOARD: all 8 terms visible as the completed board]**
@@ -157,7 +167,7 @@
 
 ---
 
-## OUTRO + CTA (7:20–7:50)
+## OUTRO + CTA (7:40–8:10)
 
 **MARIA:** Your homework: next shift, answer every callout with "Heard!" One word, one week — watch the kitchen start trusting you.
 
@@ -184,7 +194,7 @@
 - **Audio is the star:** the cold-open and payoff lines must be genuinely fast (native rush speed) — protect audio clarity, no music under either.
 - **The "good catch" beat is load-bearing:** a server catching a kitchen error, not the reverse, is this episode's reciprocity moment — don't cut it for time.
 - **James's stakes:** the under-prepped kitchen / stressed line cook subplot gives him something to manage beyond narrating vocabulary at Maria — protect his one line of real tension ("I've got twenty minutes of prep and no time").
-- **Voiceover:** Chef's register = louder, clipped, zero malice — busy, not mean. That's the episode's whole thesis.
+- **Voiceover:** Chef gets a dedicated, distinct voice actor — not James doubling. Register = louder, clipped, zero malice — busy, not mean. That's the episode's whole thesis.
 - **Safety beat:** the "Behind!" near-miss should read as a genuine workplace-safety takeaway, not just vocabulary.
 - **Whiteboard:** recap only. **Captions:** `.srt` upload only, never burned in.
 - **Continuity:** "86 salmon" recurs in Video 5's handover script as a callback — keep salmon as the 86'd item.

@@ -1,13 +1,13 @@
 # Video 4 — Script Draft
 
 **Working title:** Calling In Sick — What to Say to Your Manager (Without Feeling Guilty)
-**Status:** DRAFT v2 — rewritten per the Dec 2026 founder direction: acting first, teaching saved entirely for the closing recap. Supersedes v1's rehearsal-then-replay structure and its "demonstrate the three mistakes" device — both flagged and preserved in git history, not deleted.
+**Status:** DRAFT v3 — combination draft per Ruthy's Dec 2026 revision notes, same methodology as Video 1: strongest beats pulled from v1 (the role-play era), stakes and agency kept from v2. Supersedes v2 — both v1 and v2 preserved in git history, not deleted.
 **Level:** B1–B2
 **Characters:** Maria (server, sick at home) · James (manager, at the restaurant)
 **Format note:** Phone-call episode — intercut single-character shots (Maria's apartment / James at the restaurant). **Lowest AI-generation risk in the launch batch:** no two-character shots, no object hand-offs.
-**Runtime target:** ~7–8 minutes + 60-second Shorts promo
+**Runtime target:** ~8 minutes + 60-second Shorts promo
 
-**⚠️ Production rules (locked):** whiteboard ONLY in the recap · no captions burned into visuals (word-timed `.srt` uploaded to YouTube instead) · no "Key Phrase" labels, no rehearsal-then-replay doubling, no acted-out "mistake" demonstrations — one real call, lived once.
+**⚠️ Production rules (locked):** whiteboard ONLY in the recap · no captions burned into visuals (word-timed `.srt` uploaded to YouTube instead) · no "Key Phrase" labels, no rehearsal-then-replay doubling, no acted-out "mistake" demonstrations — one real call, lived once, plus one deliberate exception (Maria's single direct-address line bridging the cold open).
 
 ---
 
@@ -24,17 +24,23 @@
 
 ---
 
-## COLD OPEN — HOOK (0:00–0:25)
+## COLD OPEN — HOOK (0:00–0:30)
 
 **[SCENE: Maria's small apartment, early morning, low light. She's on the couch in a blanket, clearly sick, phone in hand. She rehearses, under her breath — badly.]**
 
 **MARIA (hoarse, rehearsing):** Hi James, I'm so so sorry, I know it's busy, maybe I can come at five? Or — I could try to come now, it's probably nothing—
 
-**[She lowers the phone, stuck. Hard cut — no VO lesson-preview.]**
+**[She lowers the phone, stuck.]**
+
+**[HARD CUT.]**
+
+**MARIA (VO, quiet — the one direct address in this episode):** I sat like that for almost twenty minutes. Let me show you what actually happened when I finally pressed call.
+
+**[Cut to: James, the restaurant, same morning.]**
 
 ---
 
-## PART 1 — THE SETUP (0:25–1:00)
+## PART 1 — THE SETUP (0:30–1:05)
 
 **[SCENE: The restaurant, pre-open, dark except the service lights. JAMES lets himself in, looks at a schedule on his phone, sighs — someone else already called out this week.]**
 
@@ -46,7 +52,7 @@
 
 ---
 
-## PART 2 — THE CALL (1:00–3:40)
+## PART 2 — THE CALL (1:05–3:45)
 
 **[SCENE: Intercut — Maria's couch / James at the restaurant. We hear the entire call, both sides, in real time, including her hesitation.]**
 
@@ -84,7 +90,7 @@
 
 ---
 
-## PART 3 — BOTH SIDES (3:40–5:00)
+## PART 3 — BOTH SIDES (3:45–5:00)
 
 **[SCENE: James, alone at the pass, already texting Sam. He pauses, looks at his phone a second longer than he needs to.]**
 
@@ -98,30 +104,30 @@
 
 ---
 
-## RECAP SEGMENT — ANIMATED WHITEBOARD QUIZ (5:00–6:10)
+## RECAP SEGMENT — ANIMATED WHITEBOARD QUIZ (5:00–6:20)
 
-**[REQUIRED SEGMENT — the ONLY portion of the episode where the whiteboard appears. Split-frame Maria (couch) and James (restaurant), whiteboard between them. Q → 3-SECOND PAUSE → A.]**
+**[REQUIRED SEGMENT — the ONLY portion of the episode where the whiteboard appears. Split-frame Maria (couch) and James (restaurant), whiteboard between them. Both lead this, not just James. Q → REAL pause (4–5s) → A.]**
 
-**JAMES:** Okay — that call, broken down. Answer out loud, even from under a blanket.
+**MARIA:** Before you ask me anything — let me tell you about the moment I almost made it worse.
 
-**JAMES:** Question one: when do you call in sick?
-**[PAUSE — 3s]**
+**JAMES:** The near-mistake. What was it, and what did you catch yourself doing?
+**[PAUSE — 4–5s]**
+**MARIA:** Almost offering to come in anyway. I caught it, and said "that's a bad idea, isn't it" instead — out loud, to myself as much as to him.
+
+**JAMES:** Okay — question one: when do you call in sick?
+**[PAUSE — 4–5s]**
 **MARIA:** The moment I know I can't work. Early and imperfect beats late and polished.
 
 **JAMES:** Question two: how do you open the call?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** "Hi James, it's Maria. I'm calling because I'm sick today." Then the reason, one line: "I have a fever."
 
 **JAMES:** Question three: the sentence that makes every manager relax?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** "I can check if someone can cover my shift." Offer — don't promise. And if you actually know something useful, like I did about Sam, say it.
 
-**JAMES:** Question four: I almost heard you make a mistake on that call. What was it, and what did you catch yourself doing?
-**[PAUSE — 3s]**
-**MARIA:** Almost offering to come in anyway. Caught it, and said "that's a bad idea, isn't it" instead — out loud, to myself as much as you.
-
 **JAMES:** Last one: how do you end the call?
-**[PAUSE — 3s]**
+**[PAUSE — 4–5s]**
 **MARIA:** "I'll keep you updated about tomorrow." "Do you need me to bring a doctor's note?" "Thank you for understanding."
 
 **[WHITEBOARD: all 8 phrases visible as the completed board]**
@@ -130,7 +136,7 @@
 
 ---
 
-## OUTRO + CTA (6:10–6:40)
+## OUTRO + CTA (6:20–6:50)
 
 **MARIA:** Save this video. Not for today — for the 7 a.m. when you need it. It'll be here.
 
@@ -155,7 +161,7 @@
 ## Production Notes
 
 - **Generation advantage:** single-character shots throughout (couch / restaurant intercut) — schedule this episode FIRST in composition if the test clip results are mixed; producible even under the fallback format with minimal risk.
-- **One real call, not a drill-then-replay:** the whole episode is now a single continuous phone call with natural hesitation and one unplanned moment (the near-mistake, the Sam detail) rather than a rehearsal section followed by a "real" performance of the same content. Protect that — don't let production split it back into two passes for coverage convenience.
+- **One real call, not a drill-then-replay:** the whole episode is a single continuous phone call with natural hesitation and one unplanned moment (the near-mistake, the Sam detail) rather than a rehearsal section followed by a "real" performance of the same content. Protect that — don't let production split it back into two passes for coverage convenience.
 - **Reciprocity beat:** Maria volunteering the Sam detail, unprompted, and it actually solving part of James's morning, is load-bearing. It's the moment James needs something she has.
 - **Voiceover:** Maria needs a believable "sick voice" (hoarse, tired) that stays intelligible. James starts tense (another call-out already that week) and visibly softens over the course of the call — that arc is the emotional spine of the episode.
 - **Emotional beat to protect:** James's closing line — "that call raised my opinion of you." Hold a beat after it, no rush to the outro.

@@ -10,11 +10,11 @@ Worker-side restaurant/hospitality English for immigrant workers (B1–B2). vidI
 
 | # | Video | Script status | Where |
 |---|-------|--------------|-------|
-| 1 | How to Take an Order in English — Even When the Customer Speaks Fast | 🟡 Rewritten v3 (Dec 2026, acting-first format) — awaiting Ruthy review | [`video-01-taking-orders/`](video-01-taking-orders/script-draft.md) |
-| 2 | When the Customer Is Angry — De-escalation Phrases That Work | 🟡 Rewritten v2 (Dec 2026, acting-first format) — awaiting Ruthy review | [`video-02-angry-customer/`](video-02-angry-customer/script-draft.md) |
-| 3 | Kitchen English: What the Chef Is Actually Saying to You | 🟡 Rewritten v2 (Dec 2026, acting-first format) — awaiting Ruthy review | [`video-03-kitchen-english/`](video-03-kitchen-english/script-draft.md) |
-| 4 | Calling In Sick — What to Say to Your Manager (Without Feeling Guilty) 🆕 | 🟡 Rewritten v2 (Dec 2026, acting-first format) — awaiting Ruthy review | [`video-04-calling-in-sick/`](video-04-calling-in-sick/script-draft.md) |
-| 5 | Shift Handover: Telling the Next Server What They Need to Know 🆕 | 🟡 Rewritten v2 (Dec 2026, acting-first format) — awaiting Ruthy review | [`video-05-shift-handover/`](video-05-shift-handover/script-draft.md) |
+| 1 | How to Take an Order in English — Even When the Customer Speaks Fast | 🟡 Rewritten v4 (Dec 2026, v2/v3 combination per Ruthy's notes) — awaiting Ruthy review | [`video-01-taking-orders/`](video-01-taking-orders/script-draft.md) |
+| 2 | When the Customer Is Angry — De-escalation Phrases That Work | 🟡 Rewritten v3 (Dec 2026, v1/v2 combination, same method as V1) — awaiting Ruthy review | [`video-02-angry-customer/`](video-02-angry-customer/script-draft.md) |
+| 3 | Kitchen English: What the Chef Is Actually Saying to You | 🟡 Rewritten v3 (Dec 2026, v1/v2 combination, same method as V1) — awaiting Ruthy review | [`video-03-kitchen-english/`](video-03-kitchen-english/script-draft.md) |
+| 4 | Calling In Sick — What to Say to Your Manager (Without Feeling Guilty) 🆕 | 🟡 Rewritten v3 (Dec 2026, v1/v2 combination, same method as V1) — awaiting Ruthy review | [`video-04-calling-in-sick/`](video-04-calling-in-sick/script-draft.md) |
+| 5 | Shift Handover: Telling the Next Server What They Need to Know 🆕 | 🟡 Rewritten v3 (Dec 2026, v1/v2 combination, same method as V1) — awaiting Ruthy review | [`video-05-shift-handover/`](video-05-shift-handover/script-draft.md) |
 
 ## Pipeline
 
