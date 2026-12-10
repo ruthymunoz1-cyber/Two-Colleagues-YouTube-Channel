@@ -3,7 +3,7 @@
 **Working title:** How to Take an Order in English — Even When the Customer Speaks Fast
 **Status:** DRAFT v4 — combination draft per Ruthy's Dec 2026 revision notes. Base is v3 (acting-first, stakes, Maria's agency); the rehearsal scene is rebuilt selectively from v2 (humor, hesitation, honest mistakes) rather than a taught lecture. This episode likely sets the format for the series — pacing and devices here (the rewind, the rehearsal, the shared recap) should be reused later only when they genuinely add something, not as a template to repeat mechanically. Supersedes v3 — both v2 and v3 preserved in git history, not deleted.
 **Level:** B1–B2 (natural workplace English; no textbook drills)
-**Characters:** Maria (server) · James (manager, also voices the role-play customer) · two or three one-line guest roles
+**Characters:** Maria (server) · James (manager — in Part 1 he play-acts as a customer for the rehearsal, in his own voice) · the fast-talking Customer from the cold open/payoff (dedicated, distinct voice actor — never doubled with James) · two or three one-line guest roles
 **Runtime target:** ~9 minutes (full performance, not a rushed read) + 60-second Shorts promo
 **Required elements (per handoff v2):** dual voiceovers · end-segment whiteboard recap (question → real pause → answer)
 
@@ -33,7 +33,7 @@
 
 **[SCENE: Restaurant floor, lunch rush energy. Maria at a table, order pad ready.]**
 
-**CUSTOMER (James's voice, very fast, realistic speed — the audience hears it exactly as Maria does):** "Yeah-can-I-get-the-double-bacon-burger-no-onions-extra-pickles-with-a-side-Caesar-instead-of-fries-and-an-iced-tea-half-sweet?"
+**CUSTOMER (dedicated voice actor, very fast, realistic speed — the audience hears it exactly as Maria does):** "Yeah-can-I-get-the-double-bacon-burger-no-onions-extra-pickles-with-a-side-Caesar-instead-of-fries-and-an-iced-tea-half-sweet?"
 
 **[Maria's pen freezes mid-air over the pad. A real beat — long enough that we see her actually deciding: say something now, or let it go and hope she caught enough. Her mouth opens—]**
 
@@ -215,7 +215,7 @@
 
 **REGULAR (chuckling):** Doctor says salad. My stomach says fries.
 
-**MARIA (grinning):** I'm legally required to write down what the doctor says.
+**MARIA (grinning):** The doctor wins today. I have to write down salad.
 
 **REGULAR:** Fine. Salad. Anything else, since you're going to lecture me?
 
@@ -259,7 +259,7 @@
 
 **CUSTOMER (easy, not stunned — this is just a normal lunch to him):** Cool, thanks.
 
-**[She walks off toward the kitchen. Across the room, JAMES — off the phone now, visibly less wound-up than this morning — catches the exchange. He doesn't step in and he doesn't make a thing of it. Just a small nod, and back to his clipboard.]**
+**[She walks off toward the kitchen. Across the room, JAMES — off the phone now, visibly less wound-up than this morning — catches the exchange. Just a small nod, and back to his clipboard.]**
 
 ---
 
@@ -338,8 +338,10 @@
 - **Maria's misunderstanding (Part 2, the chicken sandwich table) is the emotional core of this episode — do not cut for time.** She still gets a detail wrong even after asking for a repeat, the guest corrects her, and she carries that mistake — visibly — into greeting the next table. That beat matters more than any confidence line could.
 - **The payoff (Part 5) is a step forward, not a clean win.** Maria still doesn't catch everything on the first pass — she asks about the tea instead of guessing. Cut "every word" and any customer amazement; the point is that she handled it through conversation, not that she became perfect.
 - **Maria's agency:** The Ashland-warehouse beat is load-bearing — it's the moment James needs something Maria knows, unprompted, and she's right. James's brief follow-up line (Part 4) is what lets the audience see her contribution actually changed something, not just that it was noticed.
+- **Why James "doesn't step in" at the payoff isn't a plot point — it's a trope guard.** There's no in-story reason he would; the note exists only so nobody later adds a rescue beat (manager jumps in when she's struggling) at the edit stage. The founder memo explicitly rules out rescue stories. If a scene never tempts anyone toward that, the note can go — it's there to protect the choice, not to imply the choice was hard.
+- **Language level (B1–B2) — rehearsed vs. spontaneous speech:** Maria can sound polished on the phrases she's trained (the phrase bank) — that's the point, she's practiced them. Her unscripted humor and asides should stay plainer. A B1–B2 speaker can absolutely joke, but reaching for a precise, idiomatic register under pressure (e.g. "I'm legally required to...") reads as more fluent than the level supports — fixed in this draft to "The doctor wins today. I have to write down salad." Watch for this pattern in every future pass: simple jokes, not clever ones, from Maria; James and native-speaker guests can be as idiomatic as the scene wants.
 - **The single direct-address line (end of cold open) is intentional and should stay singular.** Don't add a second one at the payoff — the "every word" aside from an earlier draft is cut specifically so the audience watches Maria earn the moment rather than being told she did.
-- **Voiceover:** Two distinct voices. James needs a fast-customer register that a listener would not mistake for his own warmer manager voice even back-to-back — cast a separate guest voice actor if budget allows, or apply enough pitch/pace/processing to a single actor that the two are clearly distinguishable, not just "slightly different." Guest 1/2/3/Regular can be covered by the same actor with light treatment, or separate guest voices if budget allows.
+- **Voiceover:** The cold-open/payoff Customer gets a dedicated, distinct voice actor — not James doubling. Within Part 1, James voices the role-play customer himself (that's the scene's own joke — it's visibly James doing a bit), so that register just needs to be clearly "James putting on a customer voice," not a separate cast member. Guest 1/2/3/Regular can share one actor with light treatment, or separate guest voices if budget allows.
 - **Runtime:** Target is a genuine ~9 minutes of performance — rehearsal, service interruptions, reactions, and real quiz pauses all take real time. Time an actual read with those beats in before locking the script; if it still runs short, give Maria one more meaningful choice during the shift rather than padding existing lines.
 - **Format fallback:** All scene directions above translate to still-image cards + pan/zoom + B-roll if the test clip fails (`../test-clip/test-clip-brief.md`). Dialogue, recap timing, and the recap whiteboard are unchanged.
 - **Whiteboard:** Appears ONLY in the recap segment. One consistent whiteboard visual style across all episodes — it's a channel brand element.
