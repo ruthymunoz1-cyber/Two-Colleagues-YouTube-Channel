@@ -122,6 +122,8 @@ The RAMP studio's Gallery data (where these lived originally) was lost — likel
 
 **These are now the canonical reference files for regenerating or re-uploading Maria and James into any studio copy** (local, hosted, or a fresh one) — no need to regenerate from the text spec unless these are also lost. Re-upload them as each character's Reference Photo when recreating the character in a new Character Lab instance.
 
+**Correction, Dec 2026:** `james-turnaround-sheet.png` (originally misfiled as a headshot crop) is James's actual full 5-angle turnaround sheet + 2 face closeups, same structure as Maria's. He is **not** reference-photo-only after all — use this sheet the same way Maria's is used, including for judging his hands, which earlier testing wrongly assumed couldn't be checked yet.
+
 ## Entry checklist
 
 - [ ] Enter Maria in Character Lab → generate portrait → approve → pin seed
