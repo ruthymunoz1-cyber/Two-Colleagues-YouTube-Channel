@@ -1,17 +1,17 @@
-# Video 4 — Script Draft (🆕 added in handoff v2)
+# Video 4 — Script Draft
 
 **Working title:** Calling In Sick — What to Say to Your Manager (Without Feeling Guilty)
-**Status:** DRAFT v1 — written to handoff v2 rules (whiteboard recap-only, no hardcoded captions).
+**Status:** DRAFT v2 — rewritten per the Dec 2026 founder direction: acting first, teaching saved entirely for the closing recap. Supersedes v1's rehearsal-then-replay structure and its "demonstrate the three mistakes" device — both flagged and preserved in git history, not deleted.
 **Level:** B1–B2
-**Characters:** Maria (server, sick at home) · James (manager, as HIMSELF — we hear both sides of the call)
-**Format note:** Phone-call episode — intercut single-character shots (Maria's apartment / James at the restaurant). **Lowest AI-generation risk in the launch batch:** no two-character shots, no object hand-offs, until the final scene.
+**Characters:** Maria (server, sick at home) · James (manager, at the restaurant)
+**Format note:** Phone-call episode — intercut single-character shots (Maria's apartment / James at the restaurant). **Lowest AI-generation risk in the launch batch:** no two-character shots, no object hand-offs.
 **Runtime target:** ~7–8 minutes + 60-second Shorts promo
 
-**⚠️ v2 production rules (locked):** whiteboard ONLY in the recap · no captions burned into visuals (word-timed `.srt` uploaded to YouTube instead) · key phrases taught through spoken repetition.
+**⚠️ Production rules (locked):** whiteboard ONLY in the recap · no captions burned into visuals (word-timed `.srt` uploaded to YouTube instead) · no "Key Phrase" labels, no rehearsal-then-replay doubling, no acted-out "mistake" demonstrations — one real call, lived once.
 
 ---
 
-## Phrase Bank (the 8 phrases this episode teaches — whiteboard shows them ONLY in the recap)
+## Phrase Bank (reference only — never labeled in-scene; named for the first time in the recap)
 
 1. "Hi James, it's Maria. I'm calling because I'm sick today."
 2. "I have a fever." *(name it simply — one line, no oversharing)*
@@ -24,133 +24,53 @@
 
 ---
 
-## COLD OPEN — HOOK (0:00–0:30)
+## COLD OPEN — HOOK (0:00–0:25)
 
-**[SCENE: Maria's small apartment, early morning, low light. Maria on the couch in a blanket, clearly sick, staring at her phone. She rehearses — badly.]**
+**[SCENE: Maria's small apartment, early morning, low light. She's on the couch in a blanket, clearly sick, phone in hand. She rehearses, under her breath — badly.]**
 
-**MARIA (hoarse, rehearsing):** Hi James, I'm so so sorry, I know it's busy, maybe I can come at five? Or… I could try to come now, it's probably nothing—
+**MARIA (hoarse, rehearsing):** Hi James, I'm so so sorry, I know it's busy, maybe I can come at five? Or — I could try to come now, it's probably nothing—
 
-**[She lowers the phone. FREEZE FRAME.]**
-
-**MARIA (VO):** Be honest. You've written this text, deleted it, written it again. In your second language, calling in sick feels like confessing a crime.
-
-**MARIA (VO):** Today you'll hear something workers almost never get to hear: the OTHER side of this call. What your manager actually thinks. It's not what you fear.
+**[She lowers the phone, stuck. Hard cut — no VO lesson-preview.]**
 
 ---
 
-## PART 1 — THE FRAME (0:30–1:20)
+## PART 1 — THE SETUP (0:25–1:00)
 
-**[SCENE: Split framing establishes the episode — Maria's couch / James arriving at the dark restaurant, turning on lights.]**
+**[SCENE: The restaurant, pre-open, dark except the service lights. JAMES lets himself in, looks at a schedule on his phone, sighs — someone else already called out this week.]**
 
-**MARIA (VO):** Here's the fear, right? "They'll think I'm lazy. They'll think I'm lying. They'll give my shifts away."
+**JAMES (to himself, tired):** Please don't be another one…
 
-**[CUT: James, to camera, keys still in hand — manager monologue #1:]**
+**[His phone rings. MARIA's name on the screen. He hesitates half a second — bracing — then answers.]**
 
-**JAMES:** Can I tell you what a manager actually thinks when the phone rings at 7 a.m.? One thing: *"Okay — who covers the shift?"* That's it. That's the whole thought. I'm not judging your character. I'm doing a puzzle. And the earlier you call, the easier my puzzle is.
-
-**JAMES:** What actually damages my trust? Silence. A no-show. A text at 4:55 for a 5 o'clock shift. Never the honest early call.
-
-**MARIA (VO):** So the call I'm dreading… is the thing that makes him trust me MORE. Okay. Let's learn the formula.
+**JAMES (even, professional despite the morning):** Morning — this is James.
 
 ---
 
-## PART 2 — SKILL 1: CALL EARLY, CALL DIRECT (1:20–2:50)
+## PART 2 — THE CALL (1:00–3:40)
 
-**[SCENE: Maria's apartment. She sits up, phone in hand.]**
+**[SCENE: Intercut — Maria's couch / James at the restaurant. We hear the entire call, both sides, in real time, including her hesitation.]**
 
-**MARIA (VO):** Rule one: the moment you KNOW you can't work — that's when you call. Not when you find perfect English. Early and imperfect beats late and polished, every time.
+**MARIA (hoarse, steadier than her rehearsal but not perfect):** Hi James, it's Maria. I'm calling because I'm sick today.
 
-**[CUT: James at the restaurant, to camera:]**
+**JAMES (gentler than she expected):** Okay. What's going on?
 
-**JAMES:** And call — don't just text — unless your workplace prefers texts. A call says "I respect that this affects you." Thirty seconds. You can survive thirty seconds.
+**MARIA:** I have a fever. I won't be able to— *(catches a cough, pushes through)* —I won't be able to come in for my shift.
 
-**MARIA (VO):** And you start it the simplest way possible. Who you are, why you're calling:
-
-*(KEY PHRASE 1 — spoken repetition)*
-
-**MARIA (practicing, steadier):** Hi James, it's Maria. I'm calling because I'm sick today.
-
-**MARIA (VO):** No apology avalanche. No life story. Name, situation. Then the reason — ONE line, simple:
-
-*(KEY PHRASE 2 — spoken repetition)*
-
-**MARIA:** I have a fever.
-
-**[CUT: James, to camera, holding up one finger:]**
-
-**JAMES:** One line is enough. "A fever." "A stomach bug." "A bad cold." I don't need symptoms, I don't need proof on the phone, and honestly — I don't want the details before coffee.
-
----
-
-## PART 3 — SKILL 2: THE FOUR-SENTENCE FORMULA (2:50–4:30)
-
-**MARIA (VO):** Here's the whole call — four sentences. You can read them off your screen. Nobody will know.
-
-**MARIA (VO):** Sentence one, who and why — you know it. Sentence two, the impact — say clearly that you're not coming. Don't make your manager guess:
-
-*(KEY PHRASE 3 — spoken repetition)*
-
-**MARIA:** I won't be able to come in for my shift.
-
-**MARIA (VO):** Not "maybe," not "I'll try to see how I feel at four." A clear no is KIND — it lets him solve the puzzle now. Sentence three, show you called at the first possible moment:
-
-*(KEY PHRASE 4 — spoken repetition)*
+**JAMES (writing something down, not alarmed):** Got it. Thanks for calling now and not at four forty-five.
 
 **MARIA:** I wanted to let you know as early as possible.
 
-**MARIA (VO):** And sentence four — the one that separates professionals — offer a step, don't promise a miracle:
+**[A beat — she almost stops there, then adds something unplanned, a little embarrassed:]**
 
-*(KEY PHRASE 5 — spoken repetition)*
+**MARIA:** I was going to say I could just come in anyway and not touch the food, but — that's a bad idea, isn't it.
 
-**MARIA:** I can check if someone can cover my shift.
+**JAMES (a real laugh, the first relaxed sound from him all morning):** It's a restaurant. Please don't. Stay home.
 
-**[CUT: James, to camera:]**
+**MARIA:** I can check if someone can cover my shift — actually, I think Sam mentioned being free today, if that helps.
 
-**JAMES:** When someone says that sentence, I stop worrying about them completely. They're sick AND they're helping me solve it. That's the employee whose shifts are safe. — One warning, though: OFFER to check. Don't promise a replacement. Finding coverage is ultimately my job, not your guilt.
+**[That lands. James stops writing.]**
 
----
-
-## PART 4 — SKILL 3: WHAT *NOT* TO SAY (4:30–5:40)
-
-**[SCENE: Maria on the couch — she acts out each mistake; James reacts from his side.]**
-
-**MARIA (VO):** Now the three mistakes I've made in two languages.
-
-**MARIA (over-apologizing, demo):** I'm so sorry, I'm so so sorry, I feel terrible, I'm really really sorry—
-
-**JAMES (to camera):** One sorry is professional. Ten sorries make ME comfort YOU. Now I'm doing two jobs.
-
-**MARIA (over-explaining, demo):** …so it started around 2 a.m., first my throat, then my stomach, and then — you won't believe this—
-
-**JAMES (to camera, wincing):** I believe it. Please. It's 7 a.m.
-
-**MARIA (the hero mistake, demo):** …but it's FINE, I'll come in anyway, I can just not touch the food—
-
-**JAMES (to camera, suddenly serious):** No. In a restaurant? Coming in sick isn't brave — it's a health-code problem and now BOTH of us have a bad week. Stay home. That's the professional choice, not the lazy one.
-
-**MARIA (VO):** And two closers that end the call cleanly. If you might miss tomorrow too:
-
-*(KEY PHRASE 6 — spoken repetition)*
-
-**MARIA:** I'll keep you updated about tomorrow.
-
-**MARIA (VO):** And if your workplace needs paperwork — ask, don't wait to be told:
-
-*(KEY PHRASE 7 — spoken repetition)*
-
-**MARIA:** Do you need me to bring a doctor's note?
-
----
-
-## PART 5 — THE PAYOFF: THE REAL CALL, BOTH SIDES (5:40–6:40)
-
-**[SCENE: Intercut — Maria's couch / James at the pass. Phone rings. James answers. We hear the ENTIRE call, both sides, in real time.]**
-
-**JAMES:** Morning — this is James.
-
-**MARIA (hoarse but steady):** Hi James, it's Maria. I'm calling because I'm sick today. I have a fever, and I won't be able to come in for my shift. I wanted to let you know as early as possible. I can check if someone can cover.
-
-**JAMES (beat — calm, warm):** Okay. Thank you for calling early — seriously, that helps. Don't worry about coverage, I'll ask Sam. You rest.
+**JAMES:** …That actually helps a lot. I was about to spend my whole morning figuring that out myself.
 
 **MARIA:** I'll keep you updated about tomorrow. Do you need me to bring a doctor's note?
 
@@ -158,49 +78,59 @@
 
 **MARIA:** Thank you for understanding.
 
-*(KEY PHRASE 8 — landed in context)*
+**[She hangs up. Looks at the phone, almost surprised at herself.]**
 
-**[She hangs up. Looks at the phone, almost surprised.]**
-
-**MARIA (to camera, quiet):** Forty seconds. That's what I was afraid of for two hours.
-
-**[CUT: James, to camera, already writing on the schedule:]**
-
-**JAMES:** And for the record? That call RAISED my opinion of her. Remember that.
+**MARIA (quiet, to herself):** …That's it? That's what I was afraid of for two hours?
 
 ---
 
-## RECAP SEGMENT — ANIMATED WHITEBOARD QUIZ (6:40–7:40)
+## PART 3 — BOTH SIDES (3:40–5:00)
+
+**[SCENE: James, alone at the pass, already texting Sam. He pauses, looks at his phone a second longer than he needs to.]**
+
+**JAMES (to himself, half a smile):** Called me before I was even worried. And solved half my morning without being asked.
+
+**[CUT: Maria, back on the couch, pulling the blanket up, visibly relieved. Different register now — not performing confidence, just quietly having it.]**
+
+**MARIA (to herself):** Early and honest. Who knew.
+
+**[A beat of stillness on both sides — the hard part is actually already over.]**
+
+---
+
+## RECAP SEGMENT — ANIMATED WHITEBOARD QUIZ (5:00–6:10)
 
 **[REQUIRED SEGMENT — the ONLY portion of the episode where the whiteboard appears. Split-frame Maria (couch) and James (restaurant), whiteboard between them. Q → 3-SECOND PAUSE → A.]**
 
-**JAMES:** Recap — answer out loud, even from under a blanket.
+**JAMES:** Okay — that call, broken down. Answer out loud, even from under a blanket.
 
-**JAMES:** Question one: WHEN do you call in sick?
+**JAMES:** Question one: when do you call in sick?
 **[PAUSE — 3s]**
 **MARIA:** The moment I know I can't work. Early and imperfect beats late and polished.
 
-**JAMES:** Question two: the four-sentence formula — go.
+**JAMES:** Question two: how do you open the call?
 **[PAUSE — 3s]**
-**MARIA:** Who and why → "I'm calling because I'm sick today." The reason, one line → "I have a fever." The impact → "I won't be able to come in for my shift." The early flag → "I wanted to let you know as early as possible."
+**MARIA:** "Hi James, it's Maria. I'm calling because I'm sick today." Then the reason, one line: "I have a fever."
 
 **JAMES:** Question three: the sentence that makes every manager relax?
 **[PAUSE — 3s]**
-**MARIA:** "I can check if someone can cover my shift." Offer — don't promise.
+**MARIA:** "I can check if someone can cover my shift." Offer — don't promise. And if you actually know something useful, like I did about Sam, say it.
 
-**JAMES:** Question four: the three mistakes?
+**JAMES:** Question four: I almost heard you make a mistake on that call. What was it, and what did you catch yourself doing?
 **[PAUSE — 3s]**
-**MARIA:** Over-apologizing, over-explaining symptoms, and offering to come in sick anyway.
+**MARIA:** Almost offering to come in anyway. Caught it, and said "that's a bad idea, isn't it" instead — out loud, to myself as much as you.
 
 **JAMES:** Last one: how do you end the call?
 **[PAUSE — 3s]**
-**MARIA:** "I'll keep you updated about tomorrow." — "Do you need me to bring a doctor's note?" — "Thank you for understanding."
+**MARIA:** "I'll keep you updated about tomorrow." "Do you need me to bring a doctor's note?" "Thank you for understanding."
 
 **[WHITEBOARD: all 8 phrases visible as the completed board]**
 
+**JAMES:** And for the record — that call raised my opinion of you. Remember that, next time you're rehearsing it on a couch somewhere.
+
 ---
 
-## OUTRO + CTA (7:40–8:00)
+## OUTRO + CTA (6:10–6:40)
 
 **MARIA:** Save this video. Not for today — for the 7 a.m. when you need it. It'll be here.
 
@@ -214,28 +144,30 @@
 
 ## SHORTS PROMO — 5 scenes, 9:16, <60s (channel formula — text overlays allowed on Shorts)
 
-1. **Hook (0–5s):** Maria rehearsing badly, deleting the text. Text overlay: "Scared to call in sick in English?"
-2. **Sample:** The four-sentence formula, delivered clean (text overlay: 4 SENTENCES. THAT'S IT.)
-3. **Sample:** James's manager monologue — "I'm only thinking one thing: who covers the shift?"
-4. **Sample:** "I can check if someone can cover my shift." (text overlay: THE TRUST PHRASE)
+1. **Hook (0–5s):** Maria rehearsing badly, stuck mid-sentence. Text overlay: "Scared to call in sick in English?"
+2. **Sample:** The real call opening — "Hi James, it's Maria. I'm calling because I'm sick today."
+3. **Sample:** The near-mistake and self-catch — "That's a bad idea, isn't it."
+4. **Sample:** "I think Sam mentioned being free today" — the moment that actually helps James.
 5. **CTA:** "The full call — both sides — on Two Colleagues English."
 
 ---
 
 ## Production Notes
 
-- **Generation advantage:** single-character shots throughout (couch / restaurant intercut) — schedule this episode FIRST in composition if the test clip results are mixed; it's producible even under the fallback format with minimal risk.
-- **Voiceover:** Maria needs a believable "sick voice" (hoarse, tired) that stays intelligible — direct the TTS/voice take for congestion without mumble. James's manager monologues are direct-to-camera and warm; he's the emotional anchor of this episode.
-- **Emotional beat to protect:** James's final line — "That call RAISED my opinion of her." That's the guilt-killer the title promises. Hold on him a beat after it.
+- **Generation advantage:** single-character shots throughout (couch / restaurant intercut) — schedule this episode FIRST in composition if the test clip results are mixed; producible even under the fallback format with minimal risk.
+- **One real call, not a drill-then-replay:** the whole episode is now a single continuous phone call with natural hesitation and one unplanned moment (the near-mistake, the Sam detail) rather than a rehearsal section followed by a "real" performance of the same content. Protect that — don't let production split it back into two passes for coverage convenience.
+- **Reciprocity beat:** Maria volunteering the Sam detail, unprompted, and it actually solving part of James's morning, is load-bearing. It's the moment James needs something she has.
+- **Voiceover:** Maria needs a believable "sick voice" (hoarse, tired) that stays intelligible. James starts tense (another call-out already that week) and visibly softens over the course of the call — that arc is the emotional spine of the episode.
+- **Emotional beat to protect:** James's closing line — "that call raised my opinion of you." Hold a beat after it, no rush to the outro.
 - **Whiteboard:** recap only. **Captions:** `.srt` upload only, never burned in.
-- **Cultural note (kept implicit in script):** many viewers come from work cultures where sick days are penalized — the script never lectures about this, but James's calm normalizing IS the content.
+- **Cultural note (kept implicit in script):** many viewers come from work cultures where sick days are penalized — the script never lectures about this; James's calm response IS the content.
 
 ## Title / Metadata Candidates (validate with vidIQ before publish)
 
-- Calling In Sick — What to Say to Your Manager (Without Feeling Guilty) *(handoff title — default)*
-- How to Call In Sick in English — 4 Sentences (What Your Manager Really Thinks)
-- Calling In Sick in English: The Exact Script
+- Calling In Sick — What to Say to Your Manager (Without Feeling Guilty) *(default)*
+- How to Call In Sick in English — The Exact Call (What Your Manager Really Thinks)
+- Calling In Sick in English: One Real Phone Call, Both Sides
 
-**Description draft:** Writing the text, deleting it, writing it again? Calling in sick in your second language feels like confessing a crime — it isn't. Learn the 4-sentence formula, hear the entire call from BOTH sides, and find out what your manager is actually thinking (it's not what you fear). Workplace English for restaurant and hospitality workers (B1–B2).
+**Description draft:** Writing the text, deleting it, writing it again? Calling in sick in your second language feels like confessing a crime — it isn't. Hear one real call, both sides, including the moment Maria almost makes it worse and catches herself — then see all 8 phrases broken down at the end. Workplace English for restaurant and hospitality workers (B1–B2).
 
 **Tags (starter set):** calling in sick english, how to call in sick, english for work, workplace english, restaurant english, english phone call practice, english for servers, ESL work english, work conversation english, two colleagues english
