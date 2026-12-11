@@ -145,3 +145,6 @@ The RAMP studio's Gallery data (where these lived originally) was lost — likel
 
 ## Maria reference photo ear fix (2026-12-11)
 `approved-assets/maria-face-closeup-approved.webp`: the ear on the right side of the image was smaller, shorter and set higher than the other. Only the ear area was replaced (nothing else changed); both ears now match, each with two small studs. Build new close-ups from this fixed image, never from earlier generated close-ups, which drift in age and face.
+
+## Combined reference sheet (2026-12-11)
+`approved-assets/two-colleagues-combined-reference-sheet-v2.png` is the official combined sheet: Maria's turnaround sheet above James's v2 turnaround sheet (no lanyard or badge, clean-shaven). It replaces the older combined sheet that showed James with a MANAGER ID badge. `two-colleagues-reference-sheet-composite.png` is a scene image (older, shows the badge): keep as history, do not use it as a reference. Known leftover: the name tag on Maria's turnaround sheet has a tiny logo mark; the plain MARIA tag is correct in all newer stills.
