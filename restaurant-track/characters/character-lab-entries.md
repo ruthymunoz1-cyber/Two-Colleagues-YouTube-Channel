@@ -42,7 +42,7 @@ Confirmed exact field list, in order, from the live app: Name · Age · Gender/i
 - Delivery style picker: **warm teacher**
 - Needs a believable "sick voice" variant for Video 4 (hoarse but intelligible)
 - Optional: a light Spanish-accent inflection — authentic to the audience, never comedic
-- Once chosen, record the voice ID here: `____________`
+- **✅ LOCKED 2026-12-11 (Ruthy's pick):** ElevenLabs voice "Mary" (listed as "Female voice with slight accent"), voice ID `tvWD4i07Hg5L4uEvbxYV`. Use it for Maria in every episode. Rejected after listening: Irene (Canadian accent, too high), Ladypatty (sounds old), Carolina (too old), Ari (no accent), Liz and Jess (Spanish only), Olivia, Conny, Sindy, Lisa.
 
 ---
 
@@ -74,7 +74,7 @@ Confirmed exact field list, in order, from the live app: Name · Age · Gender/i
   2. **Fast customer / angry customer / chef** (role-play in Videos 1–3) — natural fast native speed, heat without cartoonishness
   3. **Manager-on-the-phone** (Video 4) — calm, brief, morning-quiet
 - Casting rule: ONE voice that can do all three (slight pace/pitch treatment for role-play mode is acceptable) — never a third voice actor; the joke is that it's always James
-- Once chosen, record the voice ID here: `____________`
+- **✅ LOCKED 2026-12-10 (Ruthy's pick):** ElevenLabs voice "James - Natural. Conversational, Warm", voice ID `c1rY2UegY9FCAFayo2PO`. Use it for James in every episode. (The earlier test voice, Benjamin, was rejected as too deep.)
 
 ---
 
@@ -124,7 +124,7 @@ Ruthy's call. No character wears a lanyard or a badge on a lanyard. Maria keeps 
 
 The RAMP studio's Gallery data (where these lived originally) was lost — likely a browser site-data clear that wiped its local storage. Ruthy located her own saved copies and they're now stored permanently in this repo, not just browser storage, at `restaurant-track/characters/approved-assets/`:
 
-- `james-master-portrait-v2.png` — **James's official master portrait** (no lanyard or badge, clean-shaven)
+- `james-master-portrait-v2.png` — **James's official master portrait** (no lanyard or badge, clean-shaven); neck smoothed 2026-12-11 (the Adam's apple bump and V-shaped creases under the chin were removed)
 - `james-turnaround-sheet-v2.png` — **James's official turnaround sheet**, 5 angles + 2 face closeups (no lanyard or badge, clean-shaven)
 - `james-master-portrait.webp` — OLD, superseded 2026-12-10 (has the "MANAGER" lanyard)
 - `maria-turnaround-sheet.webp` — Maria's approved 5-angle turnaround sheet + 3 face closeups (sheet #3, the final locked version per the log above)
