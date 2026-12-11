@@ -118,13 +118,15 @@ This supersedes every "single stud" note above. Check each Maria shot for two st
 
 Ruthy's call. No character wears a lanyard or a badge on a lanyard. Maria keeps her pinned name tag. James was already specified as clean-shaven, but generations kept adding stubble, so check every James shot for it.
 
-**Reference files below still show the old look:** James's approved portrait has the lanyard. Until it is replaced, say "no lanyard, no badge, no stubble" in every James prompt.
+**James's official references are now `james-master-portrait-v2.png` and `james-turnaround-sheet-v2.png`** in `approved-assets/`. The older James files there still show the lanyard and stubble: keep them as history, do not use them as references.
 
 ## ✅ Recovered asset files (Dec 2026)
 
 The RAMP studio's Gallery data (where these lived originally) was lost — likely a browser site-data clear that wiped its local storage. Ruthy located her own saved copies and they're now stored permanently in this repo, not just browser storage, at `restaurant-track/characters/approved-assets/`:
 
-- `james-master-portrait.webp` — James's approved master portrait (manager, black button-down, "MANAGER" lanyard)
+- `james-master-portrait-v2.png` — **James's official master portrait** (no lanyard or badge, clean-shaven)
+- `james-turnaround-sheet-v2.png` — **James's official turnaround sheet**, 5 angles + 2 face closeups (no lanyard or badge, clean-shaven)
+- `james-master-portrait.webp` — OLD, superseded 2026-12-10 (has the "MANAGER" lanyard)
 - `maria-turnaround-sheet.webp` — Maria's approved 5-angle turnaround sheet + 3 face closeups (sheet #3, the final locked version per the log above)
 - `maria-face-closeup-approved.webp` — Maria's standalone approved face-closeup reference (the one logged above as the ear/earring/hair reference for recap framing)
 
