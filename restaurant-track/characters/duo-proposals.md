@@ -25,7 +25,7 @@ The experienced colleague, not a boss-villain. He models phrases, role-plays cus
 |-----------|----------|
 | Age | Adult (40s) |
 | Look | Light-medium skin, short dark hair with gray at the temples, friendly lined face |
-| Outfit | Dark button-down with rolled sleeves, manager lanyard/badge |
+| Outfit | Dark button-down with rolled sleeves, no lanyard or badge |
 | Voice direction | Steady, encouraging, naturally faster speech — he IS the "fast speaker" the viewer must learn to understand |
 | Role in scripts | Mentor: models phrases at natural speed, then slows down; plays the customer in role-play segments |
 
@@ -52,7 +52,7 @@ The experienced colleague, not a boss-villain. He models phrases, role-plays cus
 Maria: adult woman, late 20s, medium olive skin, dark hair in a low bun, brown eyes,
 black server apron over black polo, name tag. James: adult man, 40s, light-medium skin,
 short dark hair graying at the temples, dark button-down shirt with rolled sleeves,
-manager badge on lanyard.
+no lanyard or badge.
 ```
 
 ## To Lock (blocked on decisions)

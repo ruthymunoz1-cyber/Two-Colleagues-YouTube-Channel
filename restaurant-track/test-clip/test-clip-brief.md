@@ -15,7 +15,7 @@ Realistic cinematic video, warm restaurant interior during pre-shift prep, soft 
 window light. Two people at the service counter. Maria: adult woman, late 20s, medium
 olive skin, dark hair in a low bun, brown eyes, black server apron over black polo,
 name tag. James: adult man, 40s, light-medium skin, short dark hair graying at the
-temples, dark button-down shirt with rolled sleeves, manager badge on lanyard.
+temples, dark button-down shirt with rolled sleeves, no lanyard or badge.
 James picks up a menu from the counter and hands it to Maria. Maria takes the menu
 with both hands and opens it, looking down at it. Static camera, medium two-shot,
 no camera movement. Natural body mechanics, both characters fully in frame.

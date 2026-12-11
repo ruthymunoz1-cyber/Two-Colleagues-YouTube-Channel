@@ -62,7 +62,7 @@ Confirmed exact field list, in order, from the live app: Name · Age · Gender/i
 | Eyes (free text) | gray-blue, steady, crow's feet when he smiles |
 | Face details (free text) | **Rectangular, lightly lined face (forehead and smile lines), friendly lived-in look, clean-shaven. Hair short, neat, professional, with graying temples — this is a locked identity feature; do not let generations "youthen" him or remove the gray.** *(the actual hairstyle instruction lives here, per the bug workaround)* |
 | Build (free text) | Tall (around 6'0"), broad-shouldered, average build |
-| Signature wardrobe (free text) | Dark charcoal button-down with sleeves rolled to the forearm, manager badge on a black lanyard, dark jeans-cut slacks, brown leather belt, wristwatch |
+| Signature wardrobe (free text) | Dark charcoal button-down with sleeves rolled to the forearm, no lanyard, no badge, dark jeans-cut slacks, brown leather belt, wristwatch |
 | Vibe / personality (free text) | Steady, encouraging, dry humor — the calmest person in every room |
 | Reference photo | None yet — generate from this entry, then the approved portrait becomes the reference |
 
@@ -113,6 +113,12 @@ Confirmed exact field list, in order, from the live app: Name · Age · Gender/i
 Replaces an earlier same-day note that dropped earrings from the spec. That note cited a wrong count ("3 of 5"); on recheck it was 2 of 4 generations. The cause was the references: the approved face closeup and the closeups on turnaround sheet #3 show two studs per ear. Ruthy's call: make the spec match the references.
 
 This supersedes every "single stud" note above. Check each Maria shot for two studs in each ear.
+
+## ✅ Spec change (2026-12-10) — no lanyards on anyone; James is clean-shaven
+
+Ruthy's call. No character wears a lanyard or a badge on a lanyard. Maria keeps her pinned name tag. James was already specified as clean-shaven, but generations kept adding stubble, so check every James shot for it.
+
+**Reference files below still show the old look:** James's approved portrait has the lanyard. Until it is replaced, say "no lanyard, no badge, no stubble" in every James prompt.
 
 ## ✅ Recovered asset files (Dec 2026)
 
