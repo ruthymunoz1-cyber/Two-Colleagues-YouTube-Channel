@@ -42,7 +42,7 @@ Confirmed exact field list, in order, from the live app: Name · Age · Gender/i
 - Delivery style picker: **warm teacher**
 - Needs a believable "sick voice" variant for Video 4 (hoarse but intelligible)
 - Optional: a light Spanish-accent inflection — authentic to the audience, never comedic
-- **✅ LOCKED 2026-12-11 (Ruthy's pick):** ElevenLabs voice "Mary" (listed as "Female voice with slight accent"), voice ID `tvWD4i07Hg5L4uEvbxYV`. Use it for Maria in every episode. Rejected after listening: Irene (Canadian accent, too high), Ladypatty (sounds old), Carolina (too old), Ari (no accent), Liz and Jess (Spanish only), Olivia, Conny, Sindy, Lisa.
+- **✅ LOCKED 2026-12-11 (Ruthy's pick, replaces Mary):** a designed ElevenLabs voice, saved in the workspace library as "Maria - Two Colleagues (Spanish accent, early 20s)", voice ID `PLoBhgV6Apzy6PUCCfFK`. Use it for Maria in every episode. Generate lines with model `eleven_v3` (the newer `eleven_v4` smooths out the accent). Mary (`tvWD4i07Hg5L4uEvbxYV`) was dropped because her English sounded too fluent. Rejected after listening: Irene, Ladypatty, Carolina, Ari, Liz and Jess, Olivia, Conny, Sindy, Lisa, Mary, and designed takes A–D and F.
 
 ---
 
@@ -142,3 +142,6 @@ The RAMP studio's Gallery data (where these lived originally) was lost — likel
 - [ ] Run the test clip (menu hand-off) using both sheets → score against the brief
 - [ ] Cast both voices in Voice Studio → record voice IDs above
 - [ ] Save "restaurant" location set in Location Scout
+
+## Maria reference photo ear fix (2026-12-11)
+`approved-assets/maria-face-closeup-approved.webp`: the ear on the right side of the image was smaller, shorter and set higher than the other. Only the ear area was replaced (nothing else changed); both ears now match, each with two small studs. Build new close-ups from this fixed image, never from earlier generated close-ups, which drift in age and face.
