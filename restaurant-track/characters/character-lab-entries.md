@@ -30,7 +30,7 @@ Confirmed exact field list, in order, from the live app: Name · Age · Gender/i
 | Eyes (free text) | dark brown, alert, warm |
 | Face details (free text) | **Round-oval face, soft features, expressive brows, smile lines. Hair worn in a practical low bun with a few loose strands at the temples (work-day realism).** *(the actual hairstyle instruction lives here, per the bug workaround)* |
 | Build (free text) | Average height, average build — on-her-feet-all-shift posture |
-| Signature wardrobe (free text) | Fitted black polo, black bistro server apron (waist-length) with order pad and pen in the pocket, small name tag reading MARIA on the right chest, black slacks, comfortable black work shoes |
+| Signature wardrobe (free text) | Fitted black polo, black bistro server apron (waist-length) with order pad and pen in the pocket, small name tag reading MARIA on the right chest, black slacks, comfortable black work shoes, two small stud earrings in each ear, no other jewelry |
 | Vibe / personality (free text) | Warm, hardworking, quietly determined — starts the series as a nervous learner and visibly progresses episode to episode, but never loses agency: even at her most nervous (Video 1 cold open), she's still the one noticing, deciding, and contributing — not a passenger waiting to be rescued |
 | Reference photo | None yet — generate from this entry, then the approved portrait becomes the reference |
 
@@ -42,7 +42,7 @@ Confirmed exact field list, in order, from the live app: Name · Age · Gender/i
 - Delivery style picker: **warm teacher**
 - Needs a believable "sick voice" variant for Video 4 (hoarse but intelligible)
 - Optional: a light Spanish-accent inflection — authentic to the audience, never comedic
-- Once chosen, record the voice ID here: `____________`
+- **✅ LOCKED 2026-12-11 (Ruthy's pick, replaces Mary):** a designed ElevenLabs voice, saved in the workspace library as "Maria - Two Colleagues (Spanish accent, early 20s)", voice ID `PLoBhgV6Apzy6PUCCfFK`. Use it for Maria in every episode. Generate lines with model `eleven_v3` (the newer `eleven_v4` smooths out the accent). Mary (`tvWD4i07Hg5L4uEvbxYV`) was dropped because her English sounded too fluent. Rejected after listening: Irene, Ladypatty, Carolina, Ari, Liz and Jess, Olivia, Conny, Sindy, Lisa, Mary, and designed takes A–D and F.
 
 ---
 
@@ -62,7 +62,7 @@ Confirmed exact field list, in order, from the live app: Name · Age · Gender/i
 | Eyes (free text) | gray-blue, steady, crow's feet when he smiles |
 | Face details (free text) | **Rectangular, lightly lined face (forehead and smile lines), friendly lived-in look, clean-shaven. Hair short, neat, professional, with graying temples — this is a locked identity feature; do not let generations "youthen" him or remove the gray.** *(the actual hairstyle instruction lives here, per the bug workaround)* |
 | Build (free text) | Tall (around 6'0"), broad-shouldered, average build |
-| Signature wardrobe (free text) | Dark charcoal button-down with sleeves rolled to the forearm, dark jeans-cut slacks, brown leather belt, wristwatch |
+| Signature wardrobe (free text) | Dark charcoal button-down with sleeves rolled to the forearm, no lanyard, no badge, dark jeans-cut slacks, brown leather belt, wristwatch |
 | Vibe / personality (free text) | Steady, encouraging, dry humor — the calmest person in every room |
 | Reference photo | None yet — generate from this entry, then the approved portrait becomes the reference |
 
@@ -74,7 +74,7 @@ Confirmed exact field list, in order, from the live app: Name · Age · Gender/i
   2. **Fast customer / angry customer / chef** (role-play in Videos 1–3) — natural fast native speed, heat without cartoonishness
   3. **Manager-on-the-phone** (Video 4) — calm, brief, morning-quiet
 - Casting rule: ONE voice that can do all three (slight pace/pitch treatment for role-play mode is acceptable) — never a third voice actor; the joke is that it's always James
-- Once chosen, record the voice ID here: `____________`
+- **✅ LOCKED 2026-12-10 (Ruthy's pick):** ElevenLabs voice "James - Natural. Conversational, Warm", voice ID `c1rY2UegY9FCAFayo2PO`. Use it for James in every episode. (The earlier test voice, Benjamin, was rejected as too deep.)
 
 ---
 
@@ -108,25 +108,32 @@ Confirmed exact field list, in order, from the live app: Name · Age · Gender/i
 - **⚠️ Standing rule (locked, Dec 2026) — the long-run growth curve:** this is planned as an ongoing series, not a 5-episode arc, so Maria's English keeps improving well past the launch batch — but gradually, never in unrealistic jumps. No episode should play as a noticeably large leap over the one before it; adjacent episodes should feel like neighbors on the same curve, not before-and-after shots. The direction is real and should be visible if you compare episodes that are far apart (say, Video 1 against Video 10+), the way real second-language progress actually feels — slow, uneven, mostly invisible week to week. She never arrives at perfection, or at native-like fluency — not by Video 10, not ever. A harder episode or a genuinely new situation (kitchen blame, a freeze-up, anything she hasn't faced before) can still rattle her even after real progress elsewhere — that's accurate, not a continuity error, and scripts shouldn't avoid it to protect her growth arc. Two post-launch episodes already on file reflect this correctly: Video 6 ("Blamed for Kitchen") notes her fluency as "noticeably higher than the launch batch" (a step, not a leap — still B1–B2), and Video 7 ("When Your English Freezes") deliberately holds her at that same post-launch baseline rather than advancing again, and is explicit that freezing is not a comprehension problem and doesn't make her incompetent — freezing happens at every level. Use that pairing as the model for pacing future episodes: advance occasionally, hold steady often, never regress the underlying skill even when a scene shows her rattled.
 - **Language variants (Month 3+):** use the Lab's language/culture variant generator off these two masters — Spanish: Yesenia (server) + Señor López (manager); French: Amina/Karim + Monsieur Dubois — per the handoff naming table. Variants are new characters with their own sheets, not re-skins mid-series.
 
-## ⚠️ Spec change (Dec 2026) — lanyard/manager badge dropped from James's wardrobe
+## ✅ Spec change (2026-12-10) — Maria wears TWO small studs in each ear
 
-Ruthy's call: permanently removed. James's wardrobe no longer includes the manager badge on a black lanyard. This isn't tied to a generation failure (both whiteboard-recap two-shot options were missing it anyway, which is now moot) — it's a deliberate, permanent spec change. Updated above; his approved master portrait and turnaround sheet still show the lanyard, since they predate this change — that's fine as historical reference, just don't prompt for it going forward.
+Replaces an earlier same-day note that dropped earrings from the spec. That note cited a wrong count ("3 of 5"); on recheck it was 2 of 4 generations. The cause was the references: the approved face closeup and the closeups on turnaround sheet #3 show two studs per ear. Ruthy's call: make the spec match the references.
 
-## ⚠️ Spec change (Dec 2026) — earrings dropped from Maria's wardrobe
+This supersedes every "single stud" note above. Check each Maria shot for two studs in each ear.
 
-Production testing found the single-stud-earring detail unreliable: across 5 generations of the local studio's rebuilt Maria, 3 came out with two studs per ear instead of one, regardless of prompting ("exactly one per ear, never two" did not fix it). Ruthy's call: drop the earring detail from the spec entirely rather than treat it as a mandatory per-frame manual check. Maria's wardrobe above has been updated to remove it. Any earlier-generated reference image showing earrings is still fine to use — this only affects what gets prompted for going forward.
+## ✅ Spec change (2026-12-10) — no lanyards on anyone; James is clean-shaven
+
+Ruthy's call. No character wears a lanyard or a badge on a lanyard. Maria keeps her pinned name tag. James was already specified as clean-shaven, but generations kept adding stubble, so check every James shot for it.
+
+**James's official references are now `james-master-portrait-v2.png` and `james-turnaround-sheet-v2.png`** in `approved-assets/`. The older James files there still show the lanyard and stubble: keep them as history, do not use them as references.
 
 ## ✅ Recovered asset files (Dec 2026)
 
 The RAMP studio's Gallery data (where these lived originally) was lost — likely a browser site-data clear that wiped its local storage. Ruthy located her own saved copies and they're now stored permanently in this repo, not just browser storage, at `restaurant-track/characters/approved-assets/`:
 
-- `james-master-portrait.webp` — James's approved master portrait (manager, black button-down, "MANAGER" lanyard)
+- `james-master-portrait-v2.png` — **James's official master portrait** (no lanyard or badge, clean-shaven); neck smoothed 2026-12-11 (the Adam's apple bump and V-shaped creases under the chin were removed)
+- `james-turnaround-sheet-v2.png` — **James's official turnaround sheet**, 5 angles + 2 face closeups (no lanyard or badge, clean-shaven)
+- `james-master-portrait.webp` — OLD, superseded 2026-12-10 (has the "MANAGER" lanyard)
+- `james-turnaround-sheet.png` — OLD, superseded 2026-12-10 (has the lanyard and stubble; this is the file formerly misfiled as a headshot crop — see correction below)
 - `maria-turnaround-sheet.webp` — Maria's approved 5-angle turnaround sheet + 3 face closeups (sheet #3, the final locked version per the log above)
 - `maria-face-closeup-approved.webp` — Maria's standalone approved face-closeup reference (the one logged above as the ear/earring/hair reference for recap framing)
 
 **These are now the canonical reference files for regenerating or re-uploading Maria and James into any studio copy** (local, hosted, or a fresh one) — no need to regenerate from the text spec unless these are also lost. Re-upload them as each character's Reference Photo when recreating the character in a new Character Lab instance.
 
-**Correction, Dec 2026:** `james-turnaround-sheet.png` (originally misfiled as a headshot crop) is James's actual full 5-angle turnaround sheet + 2 face closeups, same structure as Maria's. He is **not** reference-photo-only after all — use this sheet the same way Maria's is used, including for judging his hands, which earlier testing wrongly assumed couldn't be checked yet.
+**Correction, Dec 2026:** `james-turnaround-sheet.png` (originally misfiled as a headshot crop) was actually James's full 5-angle turnaround sheet + 2 face closeups all along, same structure as Maria's — he was never reference-photo-only. That file is now superseded by `james-turnaround-sheet-v2.png` (no lanyard, clean-shaven) per the lanyard/stubble spec change above, but the underlying point stands: use the current official sheet the same way Maria's is used, including for judging his hands.
 
 ## Entry checklist
 
@@ -136,3 +143,9 @@ The RAMP studio's Gallery data (where these lived originally) was lost — likel
 - [ ] Run the test clip (menu hand-off) using both sheets → score against the brief
 - [ ] Cast both voices in Voice Studio → record voice IDs above
 - [ ] Save "restaurant" location set in Location Scout
+
+## Maria reference photo ear fix (2026-12-11)
+`approved-assets/maria-face-closeup-approved.webp`: the ear on the right side of the image was smaller, shorter and set higher than the other. Only the ear area was replaced (nothing else changed); both ears now match, each with two small studs. Build new close-ups from this fixed image, never from earlier generated close-ups, which drift in age and face.
+
+## Combined reference sheet (2026-12-11)
+`approved-assets/two-colleagues-combined-reference-sheet-v2.png` is the official combined sheet: Maria's turnaround sheet above James's v2 turnaround sheet (no lanyard or badge, clean-shaven). It replaces the older combined sheet that showed James with a MANAGER ID badge. `two-colleagues-reference-sheet-composite.png` is a scene image (older, shows the badge): keep as history, do not use it as a reference. Known leftover: the name tag on Maria's turnaround sheet has a tiny logo mark; the plain MARIA tag is correct in all newer stills.
