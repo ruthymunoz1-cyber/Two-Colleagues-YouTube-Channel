@@ -18,8 +18,8 @@
 
 ## Phrase Bank (reference only — never spoken as "Key Phrase" labels; the audience meets these as things Maria does under pressure, and only hears them named in the recap)
 
-1. "Are you ready to order?"
-2. "Can I get you started with something to drink?"
+1. "Can I get you started with something to drink?"
+2. "Are you ready to order?"
 3. "Sorry, could you say that again a little slower?"
 4. "Let me make sure I got that."
 5. "So that's… [repeat the order back]"
@@ -277,9 +277,13 @@
 
 **MARIA:** Which is exactly why you read it back.
 
-**JAMES:** Okay — my turn. A customer sits down. First thing you say?
-**[PAUSE — 4–5s]**
-**MARIA:** "Are you ready to order?" — or if they need a minute, "Can I get you started with something to drink?"
+**JAMES:** Okay — my turn. A customer just sat down. What do you say first?
+**[PAUSE — 5s countdown]**
+**MARIA:** "Can I get you started with something to drink?"
+
+**JAMES:** They've had a few minutes with the menu. What do you ask now?
+**[PAUSE — 5s countdown]**
+**MARIA:** "Are you ready to order?"
 
 **JAMES:** Customer talks too fast to follow?
 **[PAUSE — 4–5s]**
@@ -300,6 +304,10 @@
 **JAMES:** And if they hadn't said medium either?
 
 **MARIA:** Then both. "How would you like that cooked?" and "Was that with fries or a salad?" But only the ones I actually still need.
+
+**JAMES:** Last thing before you leave the table. What do you ask?
+**[PAUSE — 5s countdown]**
+**MARIA:** "Anything else for you?"
 
 **[WHITEBOARD: all 8 phrases now visible, completed board]**
 
