@@ -12,6 +12,8 @@ Checked against `GATE-REPORT.md`'s own claims, on the actual assembled files.
 
 **Recommendation:** add a check for this specifically — e.g., diff a background-only crop (excluding the speaker's face/body region) between the first frame and later frames of each clip, flag anything above a small pixel-difference threshold. Brightness and face-position checks don't cover "did something new walk into frame."
 
+**Update (2026-12-22, Ruthy's call):** Ruthy had already spotted this background figure independently and decided it's acceptable for this clip — not worth a rerun just for that. Not a blocker. (For the record: the glare fix in this round was also Ruthy's catch and request, not a finding from this review — this file only confirmed it was actually fixed.) The gate-expansion recommendation above still stands as a good idea for future clips, just not something to act on retroactively here.
+
 ## Not independently re-verified here
 - Word-level lip sync (gate report already flags this as NOT VERIFIED — agreed, still open)
 - The 11 flagged pause windows in the two gate-output.txt files — not re-checked individually in this pass
