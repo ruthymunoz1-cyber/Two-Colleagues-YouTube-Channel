@@ -1,0 +1,24 @@
+outro-v5.mp4: 808 frames @ 24.00fps, face found in 808
+PAUSE CHECK (mouth must be closed inside every silence >= 0.15 s; 0.06 s grace at each edge):
+    1.17-  1.50 (0.33s)  max aperture 0.005  PASS
+   11.65- 11.96 (0.31s)  max aperture 0.002  PASS
+   13.20- 13.39 (0.18s)  max aperture 0.006  PASS
+   16.15- 16.31 (0.16s)  max aperture 0.083  FAIL (mouth open in silence)
+   16.84- 17.32 (0.49s)  max aperture 0.002  PASS
+   20.34- 20.51 (0.18s)  max aperture 0.032  PASS
+   23.93- 24.14 (0.21s)  max aperture 0.001  PASS
+   25.96- 26.44 (0.48s)  max aperture 0.043  PASS
+   31.30- 31.51 (0.21s)  max aperture 0.093  FAIL (mouth open in silence)
+SYNC CHECK (lag of mouth vs sound per speech segment; positive = mouth late; |lag| must be <= 0.12 s):
+    0.00-  1.17  lag +0.23s  corr 0.80  FAIL
+    1.50- 11.65  lag +0.29s  corr 0.17  FAIL
+   11.96- 13.20  lag +0.01s  corr 0.61  PASS
+   13.39- 16.15  lag -0.17s  corr -0.04  FAIL
+   16.31- 16.84  lag +0.27s  corr 0.94  FAIL
+   17.32- 20.34  lag -0.05s  corr 0.39  PASS
+   20.51- 23.93  lag -0.30s  corr 0.46  FAIL
+   24.14- 25.96  lag +0.30s  corr 0.68  FAIL
+   26.44- 31.30  lag +0.29s  corr 0.03  FAIL
+   31.51- 33.67  lag -0.22s  corr 0.50  FAIL
+GLOBAL LAG: mouth vs sound +0.29s (corr 0.12, corr at 0 lag 0.09; positive = mouth late)
+RESULT: pauses failed 2/9, speech segments failed 8/10
