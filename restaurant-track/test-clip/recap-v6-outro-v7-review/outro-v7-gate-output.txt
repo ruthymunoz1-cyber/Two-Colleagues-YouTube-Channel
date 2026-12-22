@@ -1,0 +1,41 @@
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=00000291C69E6C00, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1292] Flatbuffer model initialized directly from incoming litert model.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=00000291C69E82E0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1292] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=00000291C6D983D0, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1292] Flatbuffer model initialized directly from incoming litert model.
+outro-v7.mp4: 809 frames @ 23.97fps, face found in 809
+PAUSE CHECK (mouth must be closed inside every silence >= 0.15 s; 0.06 s grace at each edge):
+    1.17-  1.34 (0.17s)  max aperture 0.036  PASS
+    4.43-  4.76 (0.34s)  max aperture 0.065  FAIL (mouth open in silence)
+    8.52-  8.68 (0.16s)  max aperture 0.067  FAIL (mouth open in silence)
+   11.83- 12.14 (0.31s)  max aperture 0.006  PASS
+   13.38- 13.57 (0.18s)  max aperture 0.006  PASS
+   16.33- 16.49 (0.16s)  max aperture 0.105  FAIL (mouth open in silence)
+   17.02- 17.50 (0.49s)  max aperture 0.002  PASS
+   20.52- 20.68 (0.17s)  max aperture 0.027  PASS
+   24.06- 24.25 (0.19s)  max aperture 0.000  PASS
+   26.07- 26.55 (0.48s)  max aperture 0.043  PASS
+   31.42- 31.58 (0.16s)  max aperture 0.084  FAIL (mouth open in silence)
+SYNC CHECK (lag of mouth vs sound per speech segment; positive = mouth late; |lag| must be <= 0.12 s):
+    0.00-  1.17  lag +0.25s  corr 0.77  FAIL
+    1.34-  4.43  lag +0.28s  corr 0.32  FAIL
+    4.76-  8.52  lag +0.02s  corr 0.14  FAIL
+    8.68- 11.83  lag +0.30s  corr 0.26  FAIL
+   12.14- 13.38  lag +0.12s  corr 0.66  PASS
+   13.57- 16.33  lag -0.11s  corr -0.09  FAIL
+   16.49- 17.02  lag +0.28s  corr 0.90  FAIL
+   17.50- 20.52  lag +0.06s  corr 0.32  PASS
+   20.68- 24.06  lag -0.26s  corr 0.36  FAIL
+   24.25- 26.07  lag +0.15s  corr 0.55  FAIL
+   26.55- 31.42  lag +0.30s  corr 0.03  FAIL
+   31.58- 33.75  lag -0.09s  corr 0.49  PASS
+GLOBAL LAG: mouth vs sound +0.38s (corr 0.07, corr at 0 lag 0.00; positive = mouth late)
+RESULT: pauses failed 4/11, speech segments failed 9/12

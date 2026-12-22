@@ -1,0 +1,126 @@
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0000024DC160A350, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1292] Flatbuffer model initialized directly from incoming litert model.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0000024DC160A470, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1292] Flatbuffer model initialized directly from incoming litert model.
+INFO: [environment.cc:36] Creating LiteRT environment with options
+INFO: [accelerator_registry.cc:54] RegisterAccelerator: ptr=0000024DC195FE70, name=CpuAccelerator
+INFO: [cpu_registry.cc:75] XNNPACK CPU accelerator registered.
+INFO: [compiled_model.cc:1292] Flatbuffer model initialized directly from incoming litert model.
+recap-v6.mp4: 2745 frames @ 24.00fps, face found in 2745
+PAUSE CHECK (mouth must be closed inside every silence >= 0.15 s; 0.06 s grace at each edge):
+    0.00-  0.23 (0.23s)  max aperture 0.023  PASS
+    2.14-  2.36 (0.21s)  max aperture 0.043  PASS
+    3.69-  4.03 (0.34s)  max aperture 0.023  PASS
+    5.62-  5.77 (0.16s)  max aperture 0.004  PASS
+    7.40-  7.87 (0.47s)  max aperture 0.037  PASS
+    9.04- 10.00 (0.96s)  max aperture 0.001  PASS
+   10.04- 11.00 (0.96s)  max aperture 0.001  PASS
+   11.04- 12.00 (0.96s)  max aperture 0.001  PASS
+   12.04- 13.00 (0.96s)  max aperture 0.001  PASS
+   13.04- 13.98 (0.93s)  max aperture 0.001  PASS
+   16.37- 17.55 (1.17s)  max aperture 0.001  PASS
+   19.46- 19.89 (0.43s)  max aperture 0.037  PASS
+   20.92- 21.88 (0.96s)  max aperture 0.000  PASS
+   21.92- 22.88 (0.96s)  max aperture 0.000  PASS
+   22.92- 23.88 (0.96s)  max aperture 0.000  PASS
+   23.92- 24.88 (0.96s)  max aperture 0.000  PASS
+   24.92- 25.88 (0.96s)  max aperture 0.000  PASS
+   27.26- 28.41 (1.15s)  max aperture 0.083  FAIL (mouth open in silence)
+   30.40- 30.78 (0.39s)  max aperture 0.003  PASS
+   31.50- 32.44 (0.95s)  max aperture 0.000  PASS
+   32.49- 33.44 (0.96s)  max aperture 0.000  PASS
+   33.49- 34.44 (0.96s)  max aperture 0.000  PASS
+   34.49- 35.44 (0.96s)  max aperture 0.000  PASS
+   35.49- 36.44 (0.96s)  max aperture 0.000  PASS
+   37.02- 37.25 (0.23s)  max aperture 0.003  PASS
+   39.42- 40.55 (1.13s)  max aperture 0.001  PASS
+   42.38- 42.90 (0.51s)  max aperture 0.003  PASS
+   43.54- 44.48 (0.93s)  max aperture 0.001  PASS
+   44.52- 45.48 (0.96s)  max aperture 0.001  PASS
+   45.52- 46.48 (0.96s)  max aperture 0.001  PASS
+   46.52- 47.48 (0.96s)  max aperture 0.001  PASS
+   47.52- 48.48 (0.96s)  max aperture 0.001  PASS
+   50.15- 50.34 (0.20s)  max aperture 0.068  FAIL (mouth open in silence)
+   53.02- 54.12 (1.11s)  max aperture 0.000  PASS
+   55.43- 55.82 (0.39s)  max aperture 0.001  PASS
+   57.33- 58.21 (0.89s)  max aperture 0.000  PASS
+   58.25- 59.21 (0.96s)  max aperture 0.000  PASS
+   59.25- 60.21 (0.96s)  max aperture 0.000  PASS
+   60.25- 61.21 (0.96s)  max aperture 0.000  PASS
+   61.25- 62.21 (0.96s)  max aperture 0.000  PASS
+   63.94- 64.12 (0.18s)  max aperture 0.058  FAIL (mouth open in silence)
+   64.95- 66.08 (1.14s)  max aperture 0.001  PASS
+   68.25- 68.65 (0.40s)  max aperture 0.003  PASS
+   69.50- 70.34 (0.84s)  max aperture 0.001  PASS
+   70.38- 71.34 (0.96s)  max aperture 0.001  PASS
+   71.38- 72.34 (0.96s)  max aperture 0.001  PASS
+   72.38- 73.34 (0.96s)  max aperture 0.001  PASS
+   73.38- 74.34 (0.96s)  max aperture 0.001  PASS
+   76.10- 76.30 (0.20s)  max aperture 0.066  FAIL (mouth open in silence)
+   77.95- 79.13 (1.17s)  max aperture 0.002  PASS
+   79.77- 80.11 (0.34s)  max aperture 0.007  PASS
+   80.58- 80.75 (0.16s)  max aperture 0.036  PASS
+   82.18- 82.93 (0.75s)  max aperture 0.000  PASS
+   82.98- 83.93 (0.96s)  max aperture 0.000  PASS
+   83.98- 84.93 (0.96s)  max aperture 0.000  PASS
+   84.98- 85.93 (0.96s)  max aperture 0.000  PASS
+   85.98- 86.93 (0.96s)  max aperture 0.000  PASS
+   87.05- 87.23 (0.18s)  max aperture 0.000  PASS
+   88.06- 88.24 (0.17s)  max aperture 0.078  FAIL (mouth open in silence)
+   90.37- 91.61 (1.24s)  max aperture 0.001  PASS
+   93.69- 94.30 (0.61s)  max aperture 0.009  PASS
+   95.12- 95.83 (0.71s)  max aperture 0.001  PASS
+   95.87- 96.83 (0.96s)  max aperture 0.001  PASS
+   96.87- 97.83 (0.96s)  max aperture 0.001  PASS
+   97.87- 98.83 (0.96s)  max aperture 0.001  PASS
+   98.87- 99.83 (0.96s)  max aperture 0.001  PASS
+   99.95-100.21 (0.27s)  max aperture 0.004  PASS
+  101.43-102.11 (0.69s)  max aperture 0.001  PASS
+  106.99-107.29 (0.31s)  max aperture 0.050  FAIL (mouth open in silence)
+  108.79-108.97 (0.18s)  max aperture 0.060  FAIL (mouth open in silence)
+  110.17-110.33 (0.16s)  max aperture 0.007  PASS
+  111.42-114.44 (3.02s)  max aperture 0.004  PASS
+SYNC CHECK (lag of mouth vs sound per speech segment; positive = mouth late; |lag| must be <= 0.12 s):
+    0.23-  2.14  lag -0.07s  corr 0.35  PASS
+    2.36-  3.69  lag +0.29s  corr 0.55  FAIL
+    4.03-  5.62  lag +0.14s  corr 0.10  FAIL
+    5.77-  7.40  lag +0.29s  corr 0.61  FAIL
+    7.87-  9.04  lag -0.03s  corr 0.58  PASS
+   13.98- 16.37  lag -0.05s  corr 0.44  PASS
+   17.55- 19.46  lag -0.09s  corr 0.58  PASS
+   19.89- 20.92  lag -0.03s  corr 0.53  PASS
+   25.88- 27.26  lag +0.16s  corr 0.44  FAIL
+   28.41- 30.40  lag +0.19s  corr 0.41  FAIL
+   30.78- 31.50  lag +0.04s  corr 0.34  PASS
+   36.44- 37.02  lag -0.16s  corr 0.84  FAIL
+   37.25- 39.42  lag -0.20s  corr 0.40  FAIL
+   40.55- 42.38  lag +0.10s  corr 0.46  PASS
+   42.90- 43.54  lag -0.13s  corr 0.62  FAIL
+   48.48- 50.15  lag -0.08s  corr 0.16  FAIL
+   50.34- 53.02  lag +0.18s  corr 0.51  FAIL
+   54.12- 55.43  lag -0.10s  corr 0.34  PASS
+   55.82- 57.33  lag -0.30s  corr 0.36  FAIL
+   62.21- 63.94  lag -0.01s  corr 0.56  PASS
+   64.12- 64.95  lag +0.00s  corr 0.68  PASS
+   66.08- 68.25  lag -0.08s  corr 0.37  PASS
+   68.65- 69.50  lag -0.17s  corr 0.85  FAIL
+   74.34- 76.10  lag +0.04s  corr 0.56  PASS
+   76.30- 77.95  lag -0.20s  corr 0.48  FAIL
+   79.13- 79.77  lag -0.30s  corr 0.86  FAIL
+   80.75- 82.18  lag -0.05s  corr 0.69  PASS
+   87.23- 88.06  lag +0.08s  corr 0.63  PASS
+   88.24- 90.37  lag +0.24s  corr 0.15  FAIL
+   91.61- 93.69  lag +0.26s  corr -0.03  FAIL
+   94.30- 95.12  lag -0.30s  corr 0.90  FAIL
+  100.21-101.43  lag -0.30s  corr 0.41  FAIL
+  102.11-106.99  lag -0.19s  corr 0.02  FAIL
+  107.29-108.79  lag -0.20s  corr 0.57  FAIL
+  108.97-110.17  lag +0.22s  corr 0.04  FAIL
+  110.33-111.42  lag -0.08s  corr 0.36  PASS
+GLOBAL LAG: mouth vs sound +0.03s (corr 0.14, corr at 0 lag 0.14; positive = mouth late)
+RESULT: pauses failed 7/72, speech segments failed 21/36
